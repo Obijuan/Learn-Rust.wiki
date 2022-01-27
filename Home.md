@@ -43,3 +43,16 @@ Esto genera el fichero ejecutable `main`
 
 En rust, los elmeentos que acaban en ! significa que son **macros**. Por tanto `println!` es una macro, NO una función
 
+El gestor de paquetes de Rust es Cargo. Así se puede comprobar que está instalado:
+
+```
+$ cargo --version
+cargo 1.58.0 (f01b232bc 2022-01-19)
+```
+
+El proyecto de prueba se genera así:
+
+```
+cargo new hello_cargo
+```
+
