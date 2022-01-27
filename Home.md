@@ -135,3 +135,56 @@ obijuan@Hoth:~/Develop/Rust-learn/guessing_game$ cargo build
 
 Todos los paquetes (crates) están disponibles en esta URL: https://crates.io/
 
+Este comando se baja la documentación del proyecto actual y sus dependencias:
+
+```
+cargo doc --open
+```
+
+Este es el programa final:
+
+```rust
+use rand::Rng;
+use std::cmp::Ordering;
+use std::io;
+
+
+fn main() {
+    println!("Guess the nuber!");
+
+    let secret_number = rand::thread_rng().gen_range(1..101);
+
+    println!("The secret number is: {}", secret_number);
+
+    loop {
+
+        println!("Please input your guess.");
+
+        let mut guess = String::new();
+
+        io::stdin()
+            .read_line(&mut guess)
+            .expect("Failed to read line");
+
+        let guess: u32 = match guess.trim().parse() {
+            Ok(num) => num,
+            Err(_) => continue,
+        };
+
+        println!("You guessed: {}", guess);
+
+        match guess.cmp(&secret_number) {
+            Ordering::Less => println!("Too small!"),
+            Ordering::Greater => println!("Too big!"),
+            Ordering::Equal => {
+                println!("You win!");
+                break
+            }
+        }
+    }
+}
+```
+
+En este capítulo hay muchos conceptos!
+
+
