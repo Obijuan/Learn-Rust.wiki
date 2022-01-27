@@ -69,3 +69,15 @@ obijuan@Hoth:~/Develop/Rust-learn/hello_cargo$ cargo build
 obijuan@Hoth:~/Develop/Rust-learn/hello_cargo$
 ```
 
+El ejecutable está generado en target/debug/hello-cargo
+
+Sin embargo es mejor hacerlo todo en uno (compilación y ejecución)
+
+```
+obijuan@Hoth:~/Develop/Rust-learn/hello_cargo$ cargo run
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/hello_cargo`
+Hello, world!
+obijuan@Hoth:~/Develop/Rust-learn/hello_cargo$
+```
+
