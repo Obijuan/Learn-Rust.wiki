@@ -56,3 +56,9 @@ El proyecto de prueba se genera así:
 cargo new hello_cargo
 ```
 
+Crea el directorio src con las fuentes del hola mundo, el fichero cargo.toml (Tom's obvious minimal Language) y el directorio target que se mete en el .gitignore
+
+Los paquetes de código, en Rust, se llaman **crates**
+
+
+
