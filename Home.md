@@ -109,3 +109,27 @@ fn main() {
 
 La biblioteca estándard es `std`. Dentro de ella hay módulos. Uno de los módulos es el de salida: `io`
 
+Las variables se declaran con `let`. Si no se especifica nada, son variables **inmutables**. No se pueden cambiar. Para hacer que se puedan modificar hay que añadir la palabra clave `mut` (mutable)
+
+Si ahora añadimos una dependencia en `cargo.toml` 
+
+```
+rand = "0.8.3"
+```
+
+Al compilar se instalan y compilan las nuevas dependencias:
+
+
+```
+obijuan@Hoth:~/Develop/Rust-learn/guessing_game$ cargo build
+   Compiling libc v0.2.115
+   Compiling cfg-if v1.0.0
+   Compiling ppv-lite86 v0.2.16
+   Compiling getrandom v0.2.4
+   Compiling rand_core v0.6.3
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.4
+   Compiling guessing_game v0.1.0 (/home/obijuan/Develop/Rust-learn/guessing_game)
+    Finished dev [unoptimized + debuginfo] target(s) in 2.93s
+```
+
