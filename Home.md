@@ -1,0 +1,27 @@
+# LOG
+
+## 2022-Jan-27
+
+* [Libro: The Rust programming language](https://doc.rust-lang.org/book/)  
+
+### Instalación
+
+* https://doc.rust-lang.org/book/ch01-01-installation.html
+
+El instalador de Rust es `rustup`
+
+Los ejecutables se instalan en `~/.cargo/bin`. El path se ha modificado para que se ejecuten
+
+Para comprobar que está instalado todo ok, hay que ejecutar este comando:
+
+```
+obijuan@Hoth:~/Develop/Rust-learn$ rustc --version
+rustc 1.58.1 (db9d1b20b 2022-01-20)
+```
+
+La documentación de Rust se puede leer off-line con este comando:
+
+```
+rustup doc
+```
+
