@@ -25,3 +25,11 @@ La documentación de Rust se puede leer off-line con este comando:
 rustup doc
 ```
 
+Escribimos el hola mundo en el fichero `main.rs`:
+
+```
+rustc main.rs 
+```
+
+Esto genera el fichero ejecutable main
+
