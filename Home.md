@@ -27,9 +27,17 @@ rustup doc
 
 Escribimos el hola mundo en el fichero `main.rs`:
 
+```rust
+fn main() {
+    println!("Hello world!");
+}
+```
+
+Para obtener el ejecutable tecleamos:
+
 ```
 rustc main.rs 
 ```
 
-Esto genera el fichero ejecutable main
+Esto genera el fichero ejecutable `main`
 
