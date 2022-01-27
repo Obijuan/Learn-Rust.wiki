@@ -81,3 +81,9 @@ Hello, world!
 obijuan@Hoth:~/Develop/Rust-learn/hello_cargo$
 ```
 
+Hay un último comando: `cargo check` que compila pero no genera el ejecutable. Es mucho más rápido que cargo build
+
+### Proyecto de ejemplo: adivinanzas
+
+* https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html
+
