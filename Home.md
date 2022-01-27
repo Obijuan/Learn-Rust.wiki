@@ -200,3 +200,12 @@ let spaces = spaces.len();
 
 println!("Spaces: {}", spaces);
 ```
+* El tipo se puede especificar en los literales. Por ejemplo `57u8` es el número 57 de 8 bits (tipo u8)
+
+* Los numeros se pueden poner con _ para separar: Ej. 1_000 es lo mismo que 1000
+
+* Hexadecimal: 0x77
+* Octal: 0o77
+* Binario: 0b1111_0000
+* Byte:	b'A'
+
