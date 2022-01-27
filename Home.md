@@ -60,5 +60,12 @@ Crea el directorio src con las fuentes del hola mundo, el fichero cargo.toml (To
 
 Los paquetes de código, en Rust, se llaman **crates**
 
+Para compilar el ejemplo hacemos lo siguiente:
 
+```
+obijuan@Hoth:~/Develop/Rust-learn/hello_cargo$ cargo build
+   Compiling hello_cargo v0.1.0 (/home/obijuan/Develop/Rust-learn/hello_cargo)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.27s
+obijuan@Hoth:~/Develop/Rust-learn/hello_cargo$
+```
 
