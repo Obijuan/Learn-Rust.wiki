@@ -87,3 +87,25 @@ Hay un último comando: `cargo check` que compila pero no genera el ejecutable. 
 
 * https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html
 
+Este es el primer ejemplo:
+
+```rust
+use std::io;
+
+fn main() {
+    println!("Guess the number!");
+
+    println!("Please input your guess.");
+
+    let mut guess = String::new();
+
+    io::stdin()
+        .read_line(&mut guess)
+        .expect("Failed to read line");
+
+    println!("You guessed: {}", guess);
+}
+```
+
+La biblioteca estándard es `std`. Dentro de ella hay módulos. Uno de los módulos es el de salida: `io`
+
