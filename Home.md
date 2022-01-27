@@ -41,3 +41,5 @@ rustc main.rs
 
 Esto genera el fichero ejecutable `main`
 
+En rust, los elmeentos que acaban en ! significa que son **macros**. Por tanto `println!` es una macro, NO una función
+
