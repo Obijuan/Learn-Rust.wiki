@@ -191,3 +191,12 @@ En este capítulo hay muchos conceptos!
 ### Capítulo 3: Conceptos de programación generales
 
 * https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html
+
+La ocultación de variables es un concepto interesante. En este trozo de código, la variable space es inmutable. No se está modificndo, sino que se está definiendo una segunda variable nueva que oculta la primera
+
+```rust
+let spaces = "   ";
+let spaces = spaces.len();
+
+println!("Spaces: {}", spaces);
+```
