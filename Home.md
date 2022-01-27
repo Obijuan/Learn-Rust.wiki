@@ -133,3 +133,5 @@ obijuan@Hoth:~/Develop/Rust-learn/guessing_game$ cargo build
     Finished dev [unoptimized + debuginfo] target(s) in 2.93s
 ```
 
+Todos los paquetes (crates) están disponibles en esta URL: https://crates.io/
+
