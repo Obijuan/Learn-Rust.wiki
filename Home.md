@@ -211,6 +211,28 @@ println!("Spaces: {}", spaces);
 
 ## 2022-Jan-29
 
+Para practicar voy a utilizar el terminal ansi. Así puedo hacer animaciones, ventanas, etc...
 
+* Creamos el proyecto:
 
-* Todo: https://doc.rust-lang.org/book/ch03-04-comments.html
+```
+cargo new ansi-test
+```
+
+Este es el primer programa de ejemplo, que simplemente borra la pantalla, pone el cursor en la posición 1,1 y se imprime un mensaje de hola mundo:
+
+```rust
+fn main() {
+
+    //-- Borrar el terminal
+    print!("{esc}[2J", esc = 27 as char);
+
+    //-- Situar cursor en posicion 1,1
+    print!("{esc}[1;1H", esc = 27 as char);
+
+    //-- Imprimir un mensaje de prueba
+    println!("Hello, world!");
+}
+
+```
+
