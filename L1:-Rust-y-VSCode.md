@@ -121,5 +121,8 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-06.gif)  
 
+## Depuración paso a paso
+
+
 
 
