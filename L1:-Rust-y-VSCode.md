@@ -38,11 +38,19 @@ El directorio donde están los archivos de configuración es **.rustup** en el *
 
 ## Instalando la toolchain
 
-La toolchain se instala con el comando `rustup install stable`. Esto es lo que me gusta de Rust: que es auto-contenido. En cada sistema operativo se instala el ejecutable **rustup** y luego él solito se auto-instala TODAS las herramientas necesarias. Es una gran comodidad, y simplifica todo un montón. Ahí es donde se nota que **Rust** es un lenguaje moderno
+La toolchain se instala con el comando `rustup install stable`. Hay varias toolchains disponibles, pero nos quedamos con la **estable**. 
+
+Esto es lo que me gusta de Rust: que es auto-contenido. En cada sistema operativo se instala el ejecutable **rustup** y luego él solito se auto-instala TODAS las herramientas necesarias. Es una gran comodidad, y simplifica todo un montón. Ahí es donde se nota que **Rust** es un lenguaje moderno
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/rust-install-04.png)  
 
+## Comprobando la toolchain
 
+Si ahora volvemos a ejecutar `rustup show` nos aparece la versión del compilador de rust, que en este caso es la **1.88**
 
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/rust-install-05.png)  
 
+Comprobamos la versión invocando directamente de las herramientas que vamos a utilizar, con los comandos `rustc --version` y `cargo --version`
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/rust-install-06.png)  
 
