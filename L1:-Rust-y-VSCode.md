@@ -124,6 +124,20 @@ En esta **animación** lo vemos en acción:
 
 ## Depuración paso a paso
 
+Para ejecutar el programa paso a paso primero establecemos un **punto de ruptura** y luego pinchamos en **Debug**
 
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-08.png)  
 
+Se ejecuta el programa hasta el punto de ruptura, donde se para. En la consola vemos los mensajes que hay hasta el momento:
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-09.png)  
+
+Ahora seguimos ejecutando paso a paso, viendo cómo se ejecutan las instrucciones:
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-10.png)  
+
+En cualquier momento podemos pulsar el botón de **continuar** para reanudar la ejecución y terminar
+En esta **animación** se muestra el proceso completo
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-07.gif)  
 
