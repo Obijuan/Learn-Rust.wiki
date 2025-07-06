@@ -9,6 +9,7 @@
 * [Instalación de Rust](#instalaci%C3%B3n-de-rust)  
   * [Instalando rustup](#instalando-rustup)  
   * [Instalando la Toolchain](#instalando-la-toolchain)  
+  * [Comprobando la toolchain](#comprobando-la-toolchain)  
 
 🚧TODO🚧
 
