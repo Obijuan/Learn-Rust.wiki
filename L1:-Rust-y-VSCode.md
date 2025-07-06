@@ -55,3 +55,5 @@ Comprobamos la versión invocando directamente de las herramientas que vamos a u
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/rust-install-06.png)  
 
+# Extensiones de VSCode
+
