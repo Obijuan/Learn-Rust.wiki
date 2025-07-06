@@ -117,5 +117,9 @@ Para ejecutar el código no hay más que apretar **Run**. Se nos abre el termina
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-05.png)  
 
-En esta animación lo vemos en acción:
+En esta **animación** lo vemos en acción:
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-06.gif)  
+
+
 
