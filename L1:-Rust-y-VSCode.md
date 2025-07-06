@@ -57,3 +57,14 @@ Comprobamos la versión invocando directamente de las herramientas que vamos a u
 
 # Extensiones de VSCode
 
+Para trabajar con Rust desde VSCode instalamos estas dos extensiones:
+
+* [Rust Analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer). Es la extensión principal. Permite resaltado de sintáxis, autocompletado, documentación y ejecución de programas
+
+* [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb). Permite **depurar** paso a paso los programas de Rust
+
+Una vez instaladas lo podemos comprobar, desde las extensiones, buscamos `rust` y las dos extensiones que nos aparecen son las que necesitamos
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/vscode-ext-01.png)      
+
+
