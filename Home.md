@@ -243,6 +243,19 @@ https://google.github.io/comprehensive-rust/es/
 
 Voy a echar un vistazo. Igual aprovecho para retomarlo, y configurar VSCode para trabajar con Rust...
 
+Voy a poner en marcha los ejemplos hola-mundo de este log. Primero en la consola, y luego veo cómo instalar el VSCode
+
+EStas son las versiones que tengo instaladas al día de hoy:
+
+```bash
+obijuan@JANEL:~$ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21) (built from a source tarball)
+obijuan@JANEL:~$ cargo --version
+cargo 1.75.0
+obijuan@JANEL:~$
+```
+
+
 
 
 
