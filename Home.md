@@ -235,4 +235,14 @@ fn main() {
 }
 
 ```
+## 2025-07-06
+
+Hoy he visto en Twitter este curso de Google sobre Rust:
+
+https://google.github.io/comprehensive-rust/es/
+
+Voy a echar un vistazo. Igual aprovecho para retomarlo, y configurar VSCode para trabajar con Rust...
+
+
+
 
