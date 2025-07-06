@@ -97,6 +97,23 @@ En los siguientes apartados veremos cómo solucionarlo
 
 ## Ejecución desde la consola
 
-La ejecución del programa desde la consola del VSCode se hace sin problemas. Señalamos el directorio 
+La ejecución del programa desde la consola del VSCode se hace sin problemas. Señalamos el directorio **hello-world-01**, abrimos un terminal integrado y ejecutamos el comando `cargo run`:
 
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-03.png)  
+
+En el terminal vemos los mensajes impresos
+
+## Ejecución desde el VSCode
+
+Para **ejecutar** y **depurar** los programas desde el VSCode, abrimos una **ventana nueva del VSCode** y en ella sólo abrimos el directorio del ejemplo a probar (y NO el proyecto completo). En nuestro caso abrimos el directorio **hello-world-01**
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-04.png)  
+
+Ahora sí que vemos que la extensión funciona correctamente. Ya no aparece el mensaje rojo en la parte inferior, y se muestran las opciones **Run** y **Debug** en la parte superior del código
+
+Para ejecutar el código no hay más que apretar **Run**. Se nos abre el terminal automáticamente y se ejecuta el código
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-05.png)  
+
+En esta animación lo vemos en acción:
 
