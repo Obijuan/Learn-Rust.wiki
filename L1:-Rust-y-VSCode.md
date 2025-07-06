@@ -71,4 +71,32 @@ Una vez instaladas lo podemos comprobar, desde las extensiones, buscamos `rust` 
 
 # Programa Hola mundo
 
+Vamos a partir de un ejemplo **Hola mundo** que simplemente imprime unos mensajes en la pantalla. Este es el código:
+
+```rust
+fn main() {
+    println!("Hola mundo!");
+    println!("Probando...");
+    println!("══════════════════════════════");
+    println!("Mensaje 1");
+    println!("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
+    println!("Mensaje 2");
+    println!("──────────────────────────────");
+}
+```
+
+Abrimos desde el VSCode el repositorio donde están estos ejemplo: [Learn Rust](https://github.com/Obijuan/Learn-Rust), y navegamos hacia el ejemplo `hello-world-01` que se encuentra en la carpeta **wiki/L1/Examples/hello-world-01**. Abrimos el fichero **main.rs** de ese directorio
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-01.png)  
+
+Vemos que el fichero se muestra con **resaltado de sintáxis**. Sin embargo, la extensión no nos permite ejecutar el programa por la estructura de los directorio que hemos creado. En la parte inferior vemos que aparece un mensaje en rojo, indicando que **rust-analycer** ha fallado
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-02.png)  
+
+En los siguientes apartados veremos cómo solucionarlo
+
+## Ejecución desde la consola
+
+La ejecución del programa desde la consola del VSCode se hace sin problemas. Señalamos el directorio 
+
 
