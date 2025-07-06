@@ -38,6 +38,11 @@ El directorio donde están los archivos de configuración es **.rustup** en el *
 
 ## Instalando la toolchain
 
+La toolchain se instala con el comando `rustup install stable`. Esto es lo que me gusta de Rust: que es auto-contenido. En cada sistema operativo se instala el ejecutable **rustup** y luego él solito se auto-instala TODAS las herramientas necesarias. Es una gran comodidad, y simplifica todo un montón. Ahí es donde se nota que **Rust** es un lenguaje moderno
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/rust-install-04.png)  
+
+
 
 
 
