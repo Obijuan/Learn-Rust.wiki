@@ -313,6 +313,10 @@ La extesión permite depuración: Hay que instalar:  [CodeLLDB](https://marketpl
 
 ¡¡buenísimo!! Joder... ya lo tengo funcionando. La extensión está muy bien porque tiene un "run" en la parte superior, y un "Debug"... así que se puede ejecutar y depurar fácil y rápidamente.... ¡Eso es lo que quería! Así sí que se puede aprender bien rust...
 
+Estoy escribiendo en esta wiki:  https://github.com/Obijuan/Learn-Rust/wiki/L1:-Rust-y-VSCode
+
+Ya soy capaz de ejecutar programas en rust (y depurarlos paso a paso) desde el VSCode... ¡Listos para aprender rust!!
+
 
 
 
