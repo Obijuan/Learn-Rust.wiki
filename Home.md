@@ -311,6 +311,8 @@ obijuan@JANEL:~$
 
 La extesión permite depuración: Hay que instalar:  [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) 
 
+¡¡buenísimo!! Joder... ya lo tengo funcionando. La extensión está muy bien porque tiene un "run" en la parte superior, y un "Debug"... así que se puede ejecutar y depurar fácil y rápidamente.... ¡Eso es lo que quería! Así sí que se puede aprender bien rust...
+
 
 
 
