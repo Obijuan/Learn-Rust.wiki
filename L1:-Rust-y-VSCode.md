@@ -6,6 +6,7 @@
 
 # Contenido
 
+* [Instalación de Rust](#instalaci%C3%B3n-de-rust)  
 🚧
 
 # Introducción
