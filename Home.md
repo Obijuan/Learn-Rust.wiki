@@ -1,1 +1,2 @@
-TODO
+# Página principal. Rust y VSCODE
+
