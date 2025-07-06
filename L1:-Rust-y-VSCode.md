@@ -68,4 +68,6 @@ Una vez instaladas lo podemos comprobar, desde las extensiones, buscamos `rust` 
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/vscode-ext-01.png)      
 
+# Programa Hola mundo
+
 
