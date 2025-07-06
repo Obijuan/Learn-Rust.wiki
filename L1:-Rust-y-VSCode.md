@@ -29,6 +29,14 @@ Una vez instalado comprobamos que efectivamente está instalado, para lo que **c
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/rust-install-02.png)  
 
+Con el comando `rustup show` obtenemos más información
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/rust-install-03.png)  
+
+El directorio donde están los archivos de configuración es **.rustup** en el **HOME**
+
+## Instalando la toolchain
+
 
 
 
