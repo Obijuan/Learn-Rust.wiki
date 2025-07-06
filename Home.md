@@ -271,4 +271,47 @@ Voy a instalar esta extesión de VSCODE: https://code.visualstudio.com/docs/lang
 
 Al instalarla me dice que la versión tiene que ser 1.78 o superior. Yo tengo instalada la 1.75. Voy a actualizar
 
+He instalado rustup con apt... y ahora estoy ejecutando el comando:
+
+```bash
+obijuan@JANEL:~$ rustup default stable
+info: syncing channel updates for 'stable-x86_64-unknown-linux-gnu'
+info: latest update on 2025-06-26, rust version 1.88.0 (6b00bc388 2025-06-23)
+info: downloading component 'cargo'
+info: downloading component 'clippy'
+info: downloading component 'rust-docs'
+info: downloading component 'rust-std'
+ 29.5 MiB /  29.5 MiB (100 %)  19.1 MiB/s in  1s ETA:  0s
+info: downloading component 'rustc'
+ 76.3 MiB /  76.3 MiB (100 %)  26.9 MiB/s in  3s ETA:  0s
+info: downloading component 'rustfmt'
+info: installing component 'cargo'
+info: installing component 'clippy'
+info: installing component 'rust-docs'
+ 20.1 MiB /  20.1 MiB (100 %)  13.1 MiB/s in  1s ETA:  0s
+info: installing component 'rust-std'
+ 29.5 MiB /  29.5 MiB (100 %)  18.7 MiB/s in  1s ETA:  0s
+info: installing component 'rustc'
+ 76.3 MiB /  76.3 MiB (100 %)  19.9 MiB/s in  3s ETA:  0s
+info: installing component 'rustfmt'
+info: default toolchain set to 'stable-x86_64-unknown-linux-gnu'
+
+  stable-x86_64-unknown-linux-gnu installed - rustc 1.88.0 (6b00bc388 2025-06-23)
+```
+
+Ahora ya tengo instalada una versión superior:
+
+```bash
+obijuan@JANEL:~$ rustc --version
+rustc 1.88.0 (6b00bc388 2025-06-23)
+obijuan@JANEL:~$ cargo --version
+cargo 1.88.0 (873a06493 2025-05-10)
+obijuan@JANEL:~$ 
+```
+
+La extesión permite depuración: Hay que instalar:  [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) 
+
+
+
+
 
