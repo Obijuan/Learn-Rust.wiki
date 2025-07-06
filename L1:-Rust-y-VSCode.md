@@ -15,6 +15,7 @@
   * [Ejecución desde la consola](#ejecuci%C3%B3n-desde-la-consola)  
   * [Ejecución desde el VSCode](#ejecuci%C3%B3n-desde-el-vscode)  
   * [Depuración paso a paso](#depuraci%C3%B3n-paso-a-paso)  
+  * [Localización del ejecutable](#localizaci%C3%B3n-del-ejecutable)  
 
 🚧TODO🚧
 
