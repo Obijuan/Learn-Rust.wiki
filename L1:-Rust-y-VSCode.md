@@ -141,3 +141,13 @@ En esta **animación** se muestra el proceso completo
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-07.gif)  
 
+## Localización del ejecutable
+
+Cuando ejecutamos el programa, bien desde la consola o bien desde el VSCode, el fichero ejecutable queda almacenado en el directorio **target/debug**
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-11.png)  
+
+Este fichero ejecutable también se puede ver directametne desde la consola integrada del VSCode
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-12.png)  
+
