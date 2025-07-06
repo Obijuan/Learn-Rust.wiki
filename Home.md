@@ -255,7 +255,15 @@ cargo 1.75.0
 obijuan@JANEL:~$
 ```
 
+Para compilar el hola mundo entramos en el directorio y ejecutamos `cargo run`:
 
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/hello_cargo$ cargo run
+   Compiling hello_cargo v0.1.0 (/home/obijuan/Develop/Learn-Rust/hello_cargo)
+    Finished dev [unoptimized + debuginfo] target(s) in 1.00s
+     Running `target/debug/hello_cargo`
+Hello, world!
+```
 
-
+Esto es lo que me gusta.... que compila a la primera y de forma fácil...
 
