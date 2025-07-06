@@ -13,6 +13,7 @@
 * [Extensiones de VSCode](#extensiones-de-vscode)  
 * [Programa Hola mundo](#programa-hola-mundo)  
   * [Ejecución desde la consola](#ejecuci%C3%B3n-desde-la-consola)  
+  * [Ejecución desde el VSCode](#ejecuci%C3%B3n-desde-el-vscode)  
 
 🚧TODO🚧
 
