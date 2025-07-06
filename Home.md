@@ -267,3 +267,8 @@ Hello, world!
 
 Esto es lo que me gusta.... que compila a la primera y de forma fácil...
 
+Voy a instalar esta extesión de VSCODE: https://code.visualstudio.com/docs/languages/rust
+
+Al instalarla me dice que la versión tiene que ser 1.78 o superior. Yo tengo instalada la 1.75. Voy a actualizar
+
+
