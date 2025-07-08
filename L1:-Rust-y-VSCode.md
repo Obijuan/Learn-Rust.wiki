@@ -187,6 +187,9 @@ Desde el VSCode no se pueden crear proyectos nuevos gráficamente, sino que hay 
 
 Como no tenemos abierto el VSCode desde el directorio home de la aplicación (directorio test-01), el plugin no funciona, y no podemos ejecutar desde el VSCode (como hemos visto en las secciones anteriores)
 
+Pero si lo abrimos en otra ventana de VSCode, entonces no hay problema, y lo podemos ejecutar:
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/project-vscode-02.png)  
 
 🚧 TODO 🚧
 
