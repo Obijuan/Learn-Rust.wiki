@@ -178,11 +178,16 @@ El proceso de crear un proyecto nuevo y compilarlo es **extremadamente rápido**
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/project-03.png)  
 
+## Proyecto nuevo desde VSCode
 
+Desde el VSCode no se pueden crear proyectos nuevos gráficamente, sino que hay que abrir un **terminal integrado** y usar `cargo new` como en el apartado anterior. Vamos a crear el mismo proyecto `test-01` desde el repositorio de este tutorial. Una vez creado editamos el fichero `main.rs`:
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/project-vscode-01.png)  
+
+Como no tenemos abierto el VSCode desde el directorio home de la aplicación (directorio test-01), el plugin no funciona, y no podemos ejecutar desde el VSCode (como hemos visto en las secciones anteriores)
 
 
 🚧 TODO 🚧
 
-* Cargo new
 
 
