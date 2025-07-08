@@ -466,6 +466,6 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./var-04
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 ```
 
-(DEBUG)
+(DEBUG)  
 🚧 TODO 🚧
 
