@@ -754,6 +754,10 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./exp-01
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 ```
 
+Voy a aprovechar para ir refactorizando y ampliando este código inicial. Lo primero es convertir en globales las constantes. Al fin y al cabo son constantes!!! Las voy a sacar fuera... (Luego irán en un módulo)
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
