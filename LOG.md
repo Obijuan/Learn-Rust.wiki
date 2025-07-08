@@ -939,6 +939,110 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 
 Me está gustando mucho rust!!! Tenía ganas de volver a sentir el poder del alto nivel, pero a bajo nivel!!!!
 
+Seguimos probando más literales. Me encanta que se pueda usar el carácter `_` en cualquier momento para separar dígitos
+
+* **exp-03.rs**
+
+```rust
+//-- Más sobre literales y constantes en Rust
+
+fn main() {
+
+    //-- Definimos constantes
+    const OCTAL: u8 = 0o10;
+    const C1:u32 = 1_100;
+
+    //-- En las literales se puede especificar el tipo
+    //-- mediante un sufijo. ¡Es muy cómodo!
+    let var1 = 0xFFu8;
+    let var2 = 0xFFu16;
+
+    //-- El underscore se puede usar siempre que queramos
+    //-- con los numeros para mejorar la legibilidad
+    let var3 = 0xAA_u8;
+    const C2: u32 = 0xBEBE_CAFE;
+    const C3: u32 = 0b0011_0000_0001_0010;
+    const C4: u16 = 0xCA__FE;
+    
+    let var4 = 0xAA_usize;
+
+    println!("🟢 Constante OCTAL: {}", OCTAL);
+    println!("🟢 Constante C1: {}", C1);
+    println!("🟢 Variable var1: {}", var1);
+    println!("🟢 Variable var2: {}", var2);
+    println!("🟢 Variable var3: {}", var3);
+    println!("🟢 Constante C2: {}", C2);
+    println!("🟢 Constante C3: {}", C3);
+    println!("🟢 Variable var4: {}", var4);
+    println!("🟢 Constante C4: {}", C4);
+}
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./exp-03 
+🟢 Constante OCTAL: 8
+🟢 Constante C1: 1100
+🟢 Variable var1: 255
+🟢 Variable var2: 255
+🟢 Variable var3: 170
+🟢 Constante C2: 3200174846
+🟢 Constante C3: 12306
+🟢 Variable var4: 170
+🟢 Constante C4: 51966
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
+```
+
+Para realizar conversiones entre tipos se utiliza **as**
+
+* **exp-04.rs**
+
+```rust
+//-- Ejemplo de conversiones de tipos
+
+fn main() {
+
+    //-- varx: tipos originales
+    //-- vary: tipos convertidos
+
+    let varx1: i32 = 42;
+    let vary1: u32 = varx1 as u32;
+
+    let varx2: i8 = -1;
+    let vary2: u8 = varx2 as u8;
+
+    let vary3: u16 = varx2 as u16;
+
+    let vary4: u32 = varx2 as u32;
+
+    //-- Ejemplos de truncado
+    let varx3: u32 = 0xCAFE_BACA;
+    let vary5: u16 = varx3 as u16;
+    let vary6: u8 = varx3 as u8;
+
+    //-- Imprimimos los resultados
+    println!("🟢 varx1,vary1: {}, {}", varx1, vary1);
+    println!("🟢 varx2,vary2: {}, {}", varx2, vary2);
+    println!("🟢 varx2,vary3: {}, {}", varx2, vary3);
+    println!("🟢 varx2,vary4: {}, {}", varx2, vary4);
+    println!("🟢 varx3,vary5: {:#x}, {:#x}", varx3, vary5);
+    println!("🟢 varx3,vary6: {:#x}, {:#x}", varx3, vary6);
+}
+
+* **Resultado**: 
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./exp-04 
+🟢 varx1,vary1: 42, 42
+🟢 varx2,vary2: -1, 255
+🟢 varx2,vary3: -1, 65535
+🟢 varx2,vary4: -1, 4294967295
+🟢 varx3,vary5: 0xcafebaca, 0xbaca
+🟢 varx3,vary6: 0xcafebaca, 0xca
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
+```
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
