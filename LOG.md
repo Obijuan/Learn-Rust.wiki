@@ -347,4 +347,25 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 
 El tamaño de las variables en Rust se puede definir explícitamente. Si no se indica, entiendo que se usará por defecto el tamaño de la palabra de la máquina. En mi máquina linux debería ser de 64-bits....
 
+* **var-02.rs**
+
+```rust
+//-- Ejemplos de variables
+//-- Cálculo del tamaño de una variable
+
+fn main() {
+
+  //-- Crear una variable entera
+  let a = 10;
+
+  //-- Imprmir el valor de la variable 
+  println!("Tamaño de a: {} bytes", std::mem::size_of_val(&a));
+
+}
+```
+
+El módulo **std::mem** pertenece a las bibliotecas estándares de rust (y por tanto NO hay que importar nada!). Tiene una función para devolver el tamaño de una variable. Se pasa como argumento la referencia a la variable (puntero)
+
+Por defecto, si el tipo lo infiere rust, parece que se usan números de **32-bits**
+
 
