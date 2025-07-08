@@ -195,6 +195,14 @@ Pero si lo abrimos en otra ventana de VSCode, entonces no hay problema, y lo pod
 
 # Compilando directamente, sin Cargo
 
+A veces nos puede interesar compilar directamente un fichero rust, sin usar cargo ni tener una estructura de directorios, igual que hacemos con el GCC. Esto es muy útil sobre todo cuando se está empezando, para hacer pruebas sencillas
+
+Para compilar basta ir al directorio donde está el fichero `.rs` y ejecutar el compilador de rust: `rustc`
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/rustc-01.png)  
+
+En este ejemplo estamos editando el fichero `prueba-01.rs`, que no es más que un "Hola mundo". Abrimos un terminal integrado en ese directorio y ejecutamos `rustc prueba-01.rs`. Se ejecuta el compilador y se genera el ejecutable "prueba-01" en el mismo directorio. Lo ejecutamos y ¡Listo!. Es muy muy rápido...
+
 🚧 TODO 🚧
 
 
