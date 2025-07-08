@@ -737,7 +737,7 @@ fn main() {
 
 * **Resultado**:
 
-```rust
+```bash
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./exp-01 
 🟢 Instrucción: 0x00000013
    - Opcode: 0x13
