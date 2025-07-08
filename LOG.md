@@ -1142,7 +1142,78 @@ Me encanta cómo el tipo `true` se convierte a u8 como `1`, y `false` como `0`
 
 Rust permite incluir las pruebas unitarias en el propio fichero, lo que está de puta madre!!!. Voy a hacer pruebas para familiarizarme con su uso
 
+* **unit-test-01.rs**
 
+En el fichero está el programa principal, que define una función de incremento (inc()) y la usa...  
+Pero también está la función para pasar un test unitario
+
+```rust
+//────────────────────────────────────────────────//
+// Programa ejecutable
+// Esto es lo que se compila y ejecuta en modo 
+// normal
+//────────────────────────────────────────────────//
+
+
+//-- Definimos la función de incremento
+fn inc(x: u8) -> u8 {
+    //-- Incrementamos el valor de x
+    x + 1
+}
+
+
+fn main() {
+
+    println!("Programa Main:");
+    println!("Prueba de la función inc");
+    println!("Valor: {}, inc: {}", 5, inc(5));
+
+}
+
+//────────────────────────────────────────────────//
+//  Pruebas unitarias
+//  Estas funciones se ejecuta en modo test
+//  En este modo el programa no se ejecuta
+//────────────────────────────────────────────────//
+
+#[test]
+fn test_inc() {
+//────────────────────────────────────────────────//
+//  Prueba unitaria para la funcion inc
+//────────────────────────────────────────────────//
+    assert_eq!(inc(5), 6);
+    assert_eq!(inc(0), 1);
+    assert_eq!(inc(127), 128);
+    assert_eq!(inc(100), 101);
+}
+```
+
+Primero ejecutamos el programa normalmente:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ rustc unit-test-01.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./unit-test-01 
+Programa Main:
+Prueba de la función inc
+Valor: 5, inc: 6
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ 
+```
+
+Ahora compilamos para hacer las pruebas, y lo volvemos a ejecutar
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ rustc --test unit-test-01.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./unit-test-01 
+
+running 1 test
+test test_inc ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
+```
+
+Es una pasada... El que los test unitarios estén incorporados en el propio lenguaje es una auténtica pasada... cada vez me gusta más rust... joder.. es la leche
 
 (DEBUG)  
 🚧 TODO 🚧
