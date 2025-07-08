@@ -624,6 +624,10 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 
 Las constantes se definen con **const**. El compilador hace algo similar a #define: mete el valor directametne donde aparece en el código. Por eso las constantes NO TIENEN dirección. Y no se pueden cambiar... Hay que pensar en ellas como en un #define... lo bueno es que NO HAY PREPROCESADOR. Está todo integrado en el compilador...
 
+Para calcular el tamaño de una constante, se usa la misma función **size_of_val()** que usamos con las variables, y se pasa la referencia a la constante. PERO en realidad no hay direcciones. El compilador sabe que es una constante, y sabe su tamaño (porque es obligatorio en la definición). Por eso lo sustituye directamente. Así que aunque en el codigo aparece `std::mem::size_of_val(&A)`, en realidad NO HAY DIRECCIONES
+
+LAS CONSTANTES SIEMPRE EN MAYÚSCULAS
+
 * **const-01.rs**:
 
 ```rust
