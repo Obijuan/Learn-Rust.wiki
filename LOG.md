@@ -1069,6 +1069,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 ```
 
+Se produce un pánico... y te dice en qué línea se ha producido. Esto es así porque por defecto se compila en modo "depuración". Si se compila en modo depuración entonces no habría pánico, simplemente el valor de la variable sería 0. Todavía no sé como se compila para producción
 
 
 (DEBUG)  
