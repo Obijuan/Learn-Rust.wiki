@@ -317,7 +317,34 @@ Estoy escribiendo en esta wiki:  https://github.com/Obijuan/Learn-Rust/wiki/L1:-
 
 Ya soy capaz de ejecutar programas en rust (y depurarlos paso a paso) desde el VSCode... ¡Listos para aprender rust!!
 
+## 2025-07-08
 
+Voy a seguir el log practicando con ejemplos sencillos de rust. Quiero ir aprendiendo poco a poco, y sobre todo, generando un camino que se adapte a mi aprendizaje. Los libros y manuales de rust que estoy leyendo no me terminan de convencer... así que quiero aprenderlo como yo creo que debería ser
 
+El punto de partida es la macro **println!**, y las cadenas. Esto ya está dominado. Lo siguiente es practicar con variables....
+
+* **var-01.rs**:
+```rust
+//-- Ejemplos de variables
+
+fn main() {
+
+  //-- Crear una variable entera
+  let a = 10
+
+  //-- Imprmir el valor de la variable 
+  println!("Valor de a: {}", a);
+
+}
+```
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ rustc var-01.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./var-01 
+Valor de a: 10
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
+```
+
+El tamaño de las variables en Rust se puede definir explícitamente. Si no se indica, entiendo que se usará por defecto el tamaño de la palabra de la máquina. En mi máquina linux debería ser de 64-bits....
 
 
