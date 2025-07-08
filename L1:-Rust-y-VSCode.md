@@ -155,6 +155,21 @@ Este fichero ejecutable también se puede ver directametne desde la consola inte
 
 # Creando un proyecto nuevo
 
+Normalmente los proyectos de rust incluyen bibliotecas (conocidas como **crates**) y múltiples ficheros Todo esto se mete dentro de un proyecto con una estructura fija. Mediante el comando `cargo new` se crea automáticamente este árbol de directorios, y se queda todo listo para empezar
+
+Es una herramienta **independiente** de VSCode, que se ejecuta en la **línea de comnados**
+
+## Proyecto nuevo desde la consola
+
+Primero vamos a crear el proyecto **test-01** desde la consola. Nos vamos al directorio donde albergar este proyecto, que lo llamamos por ejemplo `test`. Dentro de ese directorio ejecutamos `cargo new test-01`
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/project-01.png)  
+
+
+
+
+
+
 🚧 TODO 🚧
 
 * Cargo new
