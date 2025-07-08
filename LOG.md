@@ -401,4 +401,6 @@ Tamaño de e: 8 bytes
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 ```
 
+(DEBUG)
+🚧 TODO 🚧
 
