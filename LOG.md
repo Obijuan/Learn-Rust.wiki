@@ -624,6 +624,34 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 
 Las constantes se definen con **const**. El compilador hace algo similar a #define: mete el valor directametne donde aparece en el código. Por eso las constantes NO TIENEN dirección. Y no se pueden cambiar... Hay que pensar en ellas como en un #define... lo bueno es que NO HAY PREPROCESADOR. Está todo integrado en el compilador...
 
+* **const-01.rs**:
+
+```rust
+//-- Impresión en diferentes bases
+
+fn main() {
+
+    //-- Consatante sin tipo definido
+    const A: u8 = 20;
+    const B: u16 = 30;
+    const C: u32 = 40;
+
+    println!("🟢 Constante A: {}, tamaño: {}", A, std::mem::size_of_val(&A));
+    println!("🟢 Constante B: {}, tamaño: {}", B, std::mem::size_of_val(&B));
+    println!("🟢 Constante C: {}, tamaño: {}", C, std::mem::size_of_val(&C));
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./const-01 
+🟢 Constante A: 20, tamaño: 1
+🟢 Constante B: 30, tamaño: 2
+🟢 Constante C: 40, tamaño: 4
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ 
+```
+
 (DEBUG)  
 🚧 TODO 🚧
 
