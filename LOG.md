@@ -415,22 +415,27 @@ fn main() {
     println!("───────────────────────────────────────────");
     println!(" ENTEROS SIN SIGNO");
     println!("────────────────────────");
-    println!("🟢  u8   ──> {} byte", std::mem::size_of::<u8>());
-    println!("🟢  u16  ──> {} bytes", std::mem::size_of::<u16>());
-    println!("🟢  u32  ──> {} bytes", std::mem::size_of::<u32>());
-    println!("🟢  u64  ──> {} bytes", std::mem::size_of::<u64>());
-    println!("🟢  u128 ──> {} bytes", std::mem::size_of::<u128>());
+    println!("🟢  u8    ──> {} byte", std::mem::size_of::<u8>());
+    println!("🟢  u16   ──> {} bytes", std::mem::size_of::<u16>());
+    println!("🟢  u32   ──> {} bytes", std::mem::size_of::<u32>());
+    println!("🟢  u64   ──> {} bytes", std::mem::size_of::<u64>());
+    println!("🟢  usize ──> {} bytes", std::mem::size_of::<usize>());
+    println!("🟢  u128  ──> {} bytes", std::mem::size_of::<u128>());
     println!("────────────────────────");
     println!(" ENTEROS CON SIGNO");
     println!("────────────────────────");
-    println!("🟢  i8   ──> {} byte", std::mem::size_of::<i8>());
-    println!("🟢  i16  ──> {} bytes", std::mem::size_of::<i16>());
-    println!("🟢  i32  ──> {} bytes", std::mem::size_of::<i32>());
-    println!("🟢  i64  ──> {} bytes", std::mem::size_of::<i64>());
-    println!("🟢  i128 ──> {} bytes", std::mem::size_of::<i128>());
+    println!("🟢  i8    ──> {} byte", std::mem::size_of::<i8>());
+    println!("🟢  i16   ──> {} bytes", std::mem::size_of::<i16>());
+    println!("🟢  i32   ──> {} bytes", std::mem::size_of::<i32>());
+    println!("🟢  i64   ──> {} bytes", std::mem::size_of::<i64>());
+    println!("🟢  isize ──> {} bytes", std::mem::size_of::<isize>());
+    println!("🟢  i128  ──> {} bytes", std::mem::size_of::<i128>());
+
 
     println!("");
+
 }
+
 ```
 
 * Resultado:
@@ -442,21 +447,23 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./var-04
 ───────────────────────────────────────────
  ENTEROS SIN SIGNO
 ────────────────────────
-🟢  u8   ──> 1 byte
-🟢  u16  ──> 2 bytes
-🟢  u32  ──> 4 bytes
-🟢  u64  ──> 8 bytes
-🟢  u128 ──> 16 bytes
+🟢  u8    ──> 1 byte
+🟢  u16   ──> 2 bytes
+🟢  u32   ──> 4 bytes
+🟢  u64   ──> 8 bytes
+🟢  usize ──> 8 bytes
+🟢  u128  ──> 16 bytes
 ────────────────────────
  ENTEROS CON SIGNO
 ────────────────────────
-🟢  i8   ──> 1 byte
-🟢  i16  ──> 2 bytes
-🟢  i32  ──> 4 bytes
-🟢  i64  ──> 8 bytes
-🟢  i128 ──> 16 bytes
+🟢  i8    ──> 1 byte
+🟢  i16   ──> 2 bytes
+🟢  i32   ──> 4 bytes
+🟢  i64   ──> 8 bytes
+🟢  isize ──> 8 bytes
+🟢  i128  ──> 16 bytes
 
-obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 ```
 
 (DEBUG)
