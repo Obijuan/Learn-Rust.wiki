@@ -157,3 +157,6 @@ Este fichero ejecutable también se puede ver directametne desde la consola inte
 
 🚧 TODO 🚧
 
+* Cargo new
+
+
