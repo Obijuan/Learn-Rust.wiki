@@ -622,6 +622,7 @@ Valor binario     : 0b10101010
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 ```
 
+Las constantes se definen con **const**. El compilador hace algo similar a #define: mete el valor directametne donde aparece en el código. Por eso las constantes NO TIENEN dirección. Y no se pueden cambiar... Hay que pensar en ellas como en un #define... lo bueno es que NO HAY PREPROCESADOR. Está todo integrado en el compilador...
 
 (DEBUG)  
 🚧 TODO 🚧
