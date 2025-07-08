@@ -152,3 +152,7 @@ Este fichero ejecutable también se puede ver directametne desde la consola inte
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/hello-world-12.png)  
 
+# Creando un proyecto nuevo
+
+🚧 TODO 🚧
+
