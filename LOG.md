@@ -466,6 +466,71 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./var-04
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 ```
 
+El tipo **usize** tiene el mismo tamaño que un **puntero** en la arquitectura en la que se ejecuta. Como estoy en un ordenador de 64-bits, sale que usize es de 64-bits... isize es igual, pero con signo... 
+
+* **var-05.rs**
+```rust
+//-- Documentacion de rust
+//-- Imprimir valores máximos y mínimos de los tipos
+
+fn main() {
+
+
+    println!("───────────────────────────────────────────");
+    println!(" TIPOS Y TAMAÑOS MÁXIMOS Y MÍNIMOS");
+    println!("───────────────────────────────────────────");
+    println!(" ENTEROS SIN SIGNO");
+    println!("────────────────────────");
+    println!("🟢  u8    ──> MAX: {}", u8::MAX);
+    println!("🟢  u16   ──> MAX: {}", u16::MAX);
+    println!("🟢  u32   ──> MAX: {}", u32::MAX);
+    println!("🟢  u64   ──> MAX: {}", u64::MAX);
+    println!("🟢  usize ──> MAX: {}", usize::MAX);
+    println!("🟢  u128  ──> MAX: {}", u128::MAX);
+    println!("────────────────────────");
+    println!(" ENTEROS CON SIGNO");
+    println!("────────────────────────");
+    println!("🟢  i8: (MIN: {}, MAX: {})", i8::MIN, i8::MAX);
+    println!("🟢  i16: (MIN: {}, MAX: {})", i16::MIN, i16::MAX);
+    println!("🟢  i32: (MIN: {}, MAX: {})", i32::MIN, i32::MAX);
+    println!("🟢  i64: (MIN: {}, MAX: {})", i64::MIN, i64::MAX);
+    println!("🟢  isize: (MIN: {}, MAX: {})", isize::MIN, isize::MAX);
+    println!("🟢  i128: (MIN: {}, MAX: {})", i128::MIN, i128::MAX);
+    println!("");
+
+}
+```
+
+* Resultado:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./var-05
+───────────────────────────────────────────
+ TIPOS Y TAMAÑOS MÁXIMOS Y MÍNIMOS
+───────────────────────────────────────────
+ ENTEROS SIN SIGNO
+────────────────────────
+🟢  u8    ──> MAX: 255
+🟢  u16   ──> MAX: 65535
+🟢  u32   ──> MAX: 4294967295
+🟢  u64   ──> MAX: 18446744073709551615
+🟢  usize ──> MAX: 18446744073709551615
+🟢  u128  ──> MAX: 340282366920938463463374607431768211455
+────────────────────────
+ ENTEROS CON SIGNO
+────────────────────────
+🟢  i8: (MIN: -128, MAX: 127)
+🟢  i16: (MIN: -32768, MAX: 32767)
+🟢  i32: (MIN: -2147483648, MAX: 2147483647)
+🟢  i64: (MIN: -9223372036854775808, MAX: 9223372036854775807)
+🟢  isize: (MIN: -9223372036854775808, MAX: 9223372036854775807)
+🟢  i128: (MIN: -170141183460469231731687303715884105728, MAX: 170141183460469231731687303715884105727)
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ 
+```
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
