@@ -1138,6 +1138,12 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 
 Me encanta cómo el tipo `true` se convierte a u8 como `1`, y `false` como `0`
 
+### Pruebas unitarias
+
+Rust permite incluir las pruebas unitarias en el propio fichero, lo que está de puta madre!!!. Voy a hacer pruebas para familiarizarme con su uso
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
