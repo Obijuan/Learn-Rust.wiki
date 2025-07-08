@@ -165,7 +165,17 @@ Primero vamos a crear el proyecto **test-01** desde la consola. Nos vamos al dir
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/project-01.png)  
 
+Se nos crea la estructura de directorios y ficheros de un **proyecto "Hola mundo"**. Lo podemos ver con el comando `tree`
 
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/project-02.png)  
+
+El **directorio principal** (o home) de la aplicación es el nombre que le hemos dado al proyecto: **test-01**. Dentro de este home encontramos el fichero **Cargo.toml** que se usa para establecer la configuración del proyecto: nombre, versión, dependencias... Es similar al `package.json` de Nodejs
+
+Las fuentes se encuentran en `src`, donde el programa principal tiene que estar en el fichero `main.rs`
+
+El proceso de crear un proyecto nuevo y compilarlo es **extremadamente rápido**. Ejecutamos `cargo new`, entramos en el directorio del proyecto y ejecutamos con `cargo run`:
+
+![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/project-03.png)  
 
 
 
