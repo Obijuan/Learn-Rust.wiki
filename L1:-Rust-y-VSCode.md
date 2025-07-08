@@ -19,6 +19,7 @@
 * [Creando un proyecto nuevo](#creando-un-proyecto-nuevo)  
   * [Proyecto nuevo desde la consola](#proyecto-nuevo-desde-la-consola)  
   * [Proyecto nuevo desde vscode](#proyecto-nuevo-desde-vscode)  
+* [Compilando directamente, sin Cargo](#compilando-directamente-sin-cargo)  
 
 
 🚧TODO🚧
