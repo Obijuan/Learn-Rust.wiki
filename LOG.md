@@ -1071,6 +1071,72 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 
 Se produce un pánico... y te dice en qué línea se ha producido. Esto es así porque por defecto se compila en modo "depuración". Si se compila en modo depuración entonces no habría pánico, simplemente el valor de la variable sería 0. Todavía no sé como se compila para producción
 
+Vamos a probar el tipo bool, y la conversión de bool a entero:
+
+* **exp-06.rs**
+
+```rust
+//-- Ejemplo booleanos
+
+fn main() {
+
+    let bool1 = true;
+    let bool2 = false;
+    let bool3 = bool1 && bool2;
+    let bool4 = bool1 || bool2;
+    let bool5 = !bool1;
+    let bool6 = bool1 == bool2;
+    let bool7 = bool1 != bool2;
+
+    let var1: u8 = 42;
+    let var2: u8 = 42;
+    let var3: u8 = 3;
+    let bool8 = var1 == var2;
+    let bool9 = var1 != var3;
+    let bool10 = var1 < var2;
+    let bool11 = var1 > var3;
+
+    //-- Conversion de booleanos a enteros
+    let var4: u8 = bool1 as u8;
+    let var5: u8 = bool2 as u8;
+
+    println!("bool1: {}", bool1);
+    println!("bool2: {}", bool2);
+    println!("bool3 (bool1 && bool2): {}", bool3);
+    println!("bool4 (bool1 || bool2): {}", bool4);
+    println!("bool5 (!bool1): {}", bool5);
+    println!("bool6 (bool1 == bool2): {}", bool6);
+    println!("bool7 (bool1 != bool2): {}", bool7);
+    println!("bool8 (var1 == var2): {}", bool8);
+    println!("bool9 (var1 != var3): {}", bool9);
+    println!("bool10 (var1 < var2): {}", bool10);
+    println!("bool11 (var1 > var3): {}", bool11);
+    println!("var4 (bool1 as u8): {}", var4);
+    println!("var5 (bool2 as u8): {}", var5);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./exp-06 
+bool1: true
+bool2: false
+bool3 (bool1 && bool2): false
+bool4 (bool1 || bool2): true
+bool5 (!bool1): false
+bool6 (bool1 == bool2): false
+bool7 (bool1 != bool2): true
+bool8 (var1 == var2): true
+bool9 (var1 != var3): true
+bool10 (var1 < var2): false
+bool11 (var1 > var3): true
+var4 (bool1 as u8): 1
+var5 (bool2 as u8): 0
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
+```
+
+Me encanta cómo el tipo `true` se convierte a u8 como `1`, y `false` como `0`
 
 (DEBUG)  
 🚧 TODO 🚧
