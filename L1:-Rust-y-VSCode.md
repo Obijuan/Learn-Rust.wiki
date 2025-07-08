@@ -20,6 +20,7 @@
   * [Proyecto nuevo desde la consola](#proyecto-nuevo-desde-la-consola)  
   * [Proyecto nuevo desde vscode](#proyecto-nuevo-desde-vscode)  
 
+
 🚧TODO🚧
 
 # Introducción
@@ -190,6 +191,8 @@ Como no tenemos abierto el VSCode desde el directorio home de la aplicación (di
 Pero si lo abrimos en otra ventana de VSCode, entonces no hay problema, y lo podemos ejecutar:
 
 ![](https://github.com/Obijuan/Learn-Rust/blob/main/wiki/L1/project-vscode-02.png)  
+
+# Compilando directamente, sin Cargo
 
 🚧 TODO 🚧
 
