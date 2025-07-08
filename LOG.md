@@ -1042,6 +1042,7 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./exp-04
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 ```
 
+Vamos a provocar algunos overflows... a ver qué pasa...
 
 (DEBUG)  
 🚧 TODO 🚧
