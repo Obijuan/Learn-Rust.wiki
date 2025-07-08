@@ -18,6 +18,7 @@
   * [Localización del ejecutable](#localizaci%C3%B3n-del-ejecutable)  
 * [Creando un proyecto nuevo](#creando-un-proyecto-nuevo)  
   * [Proyecto nuevo desde la consola](#proyecto-nuevo-desde-la-consola)  
+  * [Proyecto nuevo desde vscode](#proyecto-nuevo-desde-vscode)  
 
 🚧TODO🚧
 
