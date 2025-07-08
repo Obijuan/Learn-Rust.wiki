@@ -593,6 +593,35 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./var-06
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ 
 ```
 
+En este ejemplo se muestra cómo imprimir una variable de 1 byte en diferentes bases:
+
+* **var-07.rs**
+
+```rust
+//-- Impresión en diferentes bases
+
+fn main() {
+
+
+    let a: u8 = 0xAA;
+
+    println!("Valor decimal     : {}", a);
+    println!("Valor hexadecimal : {:#X}", a);
+    println!("Valor binario     : {:#b}", a);
+
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./var-07 
+Valor decimal     : 170
+Valor hexadecimal : 0xAA
+Valor binario     : 0b10101010
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
+```
+
 
 (DEBUG)  
 🚧 TODO 🚧
