@@ -1044,6 +1044,33 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 
 Vamos a provocar algunos overflows... a ver qué pasa...
 
+* **exp-05.rs**
+
+```rust
+//-- Ejemplo de overflows
+
+fn main() {
+
+    let var1: u8 = 255;
+    let var2: u8 = var1 + 1; 
+
+    println!("var1: {}, var2: {}", var1, var2);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$ ./exp-05 
+
+thread 'main' panicked at exp-05.rs:6:20:
+attempt to add with overflow
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
+```
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
