@@ -1215,6 +1215,14 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-08$
 
 Es una pasada... El que los test unitarios estén incorporados en el propio lenguaje es una auténtica pasada... cada vez me gusta más rust... joder.. es la leche
 
+## 2025-07-09
+
+La documentación oficial de rust está en este enlace:
+
+https://doc.rust-lang.org/stable/
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
