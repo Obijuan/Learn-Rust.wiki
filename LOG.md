@@ -1223,6 +1223,59 @@ https://doc.rust-lang.org/stable/
 
 Voy a continuar con el desensamblador de rv. Es momento de añadir algunas funciones de test para ir fijando conceptos
 
+* **rv-dasm.rs**
+
+(No se incluye las fuentes, sólo las funciones de test)
+
+```rust
+#[test]
+fn test_get_rd() {
+    //-- Test de la función get_rd
+
+    //-- Instrucciones reales
+    assert_eq!(get_rd(0x0000_0013), 0);
+    assert_eq!(get_rd(0x0aa0_0093), 1);
+
+    //-- Instrucciones inventandas
+    assert_eq!(get_rd(0x0000_0000 | 0b00000_0000000), 0);
+    assert_eq!(get_rd(0x0000_0000 | 0b00001_0000000), 1);
+    assert_eq!(get_rd(0xFFFF_0000 | 0b00010_0000000), 2); 
+    assert_eq!(get_rd(0xFFFF_0000 | 0b00100_0000000), 4); 
+    assert_eq!(get_rd(0xFFFF_0000 | 0b01000_0000000), 8); 
+    assert_eq!(get_rd(0xFFFF_0000 | 0b10000_0000000), 16);
+    assert_eq!(get_rd(0xFFFF_0000 | 0b10001_0000000), 17); 
+    assert_eq!(get_rd(0xFFFF_0000 | 0b11111_0000000), 31); 
+}
+
+#[test]
+fn test_get_func3() {
+  //-- Test de la función get_func3
+
+  assert_eq!(get_func3(0b_0000000_00000_00000_000_00000_0000000), 0b000);
+  assert_eq!(get_func3(0b_0000000_00000_00000_001_00000_0000000), 0b001);
+  assert_eq!(get_func3(0b_0000000_00000_00000_010_00000_0000000), 0b010);
+  assert_eq!(get_func3(0b_0000000_00000_00000_100_00000_0000000), 0b100);
+  assert_eq!(get_func3(0b_0000000_00000_00000_111_00000_0000000), 0b111);
+}
+```
+
+Qué fácil es hacer los tests!!!!
+
+Todavía no están hechas todas las funciones. Este es el resultado:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-09$ rustc --test rv-dasm.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-09$ ./rv-dasm 
+
+running 3 tests
+test test_get_func3 ... ok
+test test_get_opcode ... ok
+test test_get_rd ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-09$
+```
 
 (DEBUG)  
 🚧 TODO 🚧
