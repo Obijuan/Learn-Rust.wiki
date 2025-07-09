@@ -1221,6 +1221,7 @@ La documentación oficial de rust está en este enlace:
 
 https://doc.rust-lang.org/stable/
 
+Voy a continuar con el desensamblador de rv. Es momento de añadir algunas funciones de test para ir fijando conceptos
 
 
 (DEBUG)  
