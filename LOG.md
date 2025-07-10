@@ -1787,6 +1787,77 @@ El valor de a es: a
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
 ```
 
+* Ejemplo **char-02.rs**
+
+El tamaño de la variable char es de 32 bits (4 bytes). Es debido a que permite almacenar caracteres unicode
+
+```rust
+//-- Pruebas con el tipo char
+
+fn main() {
+
+    //-- Variable de tipo char
+    let a: char = 'a';
+
+    println!("El valor de a es: {}", a);
+
+    //-- Imprimir el tamaño de la variable
+    println!("El tamaño de a es: {} bytes", std::mem::size_of_val(&a));
+    println!("El tamaño de char es: {} bytes", std::mem::size_of::<char>());    
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc char-02.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./char-02 
+El valor de a es: a
+El tamaño de a es: 4 bytes
+El tamaño de char es: 4 bytes
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
+
+* Ejemplo **char-03.rs**
+
+En este ejemplo utilizamos caracteres unicode
+
+```rust
+//-- Probando caracteres unicode
+
+fn main() {
+    // Caracteres unicode
+    let char1 = 'a'; // Letra a
+    let char2 = 'ñ'; // Letra ñ
+    let char3 = 'ü'; // Letra ü
+    let char4 = '😊'; // Emoji
+    let char5 = '🟢'; 
+    let char6 = '🚀'; // Cohete
+    let char7 = '─'; 
+
+    println!("Caracter 1: {}", char1);
+    println!("Caracter 2: {}", char2);
+    println!("Caracter 3: {}", char3);
+    println!("Caracter 4: {}", char4);
+    println!("Caracter 5: {}", char5);
+    println!("Caracter 6: {}", char6);
+    println!("Caracter 7: {}", char7);   
+}
+```
+
+* **Resultado**:
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc char-03.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./char-03 
+Caracter 1: a
+Caracter 2: ñ
+Caracter 3: ü
+Caracter 4: 😊
+Caracter 5: 🟢
+Caracter 6: 🚀
+Caracter 7: ─
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
+```
 
 
 
