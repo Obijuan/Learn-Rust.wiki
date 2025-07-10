@@ -1476,6 +1476,8 @@ test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+El siguiente paso es construir un array de constantes, con las instrucciones a desensamblar, y recorrerlo...
+
 (DEBUG)  
 🚧 TODO 🚧
 
