@@ -1677,7 +1677,82 @@ Elemento 4 --> 50
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+## rv-dasm
 
+* **rv-dasm-03.rs**
+
+He refactorizado el programa principal para meter las instrucciones en un array constante, y luego usar un bucle para recorrerlo, mostrando cada instrucción en humano
+
+```rust
+//────────────────────────────────────────────────
+//  PROGRAMA PRINCIPAL
+//────────────────────────────────────────────────
+fn main() {
+
+    //-- Instrucciones RISC-V a desensamblar
+    const INSTS: [u32; 12] = [
+        0x00000013_u32, // 1: addi x0, x0, 0
+        0x00100093_u32, // 2: addi x1, x0, 1
+        0x00200113_u32, // 3: addi x2, x0, 2
+        0xfff00193_u32, // 4: addi x3, x0, -1
+        0x7ff00213_u32, // 5: addi x4, x0, 0x7ff
+        0x00308f93_u32, // 6: addi x31, x1, 3
+        0x00410413_u32, // 7: addi x8, x2, 4
+        0x00820813_u32, // 8: addi x16, x4, 8
+        0x01040893_u32, // 9: addi x17, x8, 16
+        0xff040893_u32, // 10: addi x18, x8, -16
+        0x80040893_u32, // 11: addi x17, x8, -2048
+        0x0aa00093_u32  // 12: addi x1, x0, 0xAA    
+    ];
+ 
+    //-- Desensamblar las instrucciones
+    for i in 0..INSTS.len() {
+        print_instruction(INSTS[i]);
+    }      
+}
+```
+
+* **Resultado**:
+
+```rust
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc rv-dasm-03.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./rv-dasm-03
+🟢 [0x00000013]: addi x0, x0, 0
+🟢 [0x00100093]: addi x1, x0, 1
+🟢 [0x00200113]: addi x2, x0, 2
+🟢 [0xFFF00193]: addi x3, x0, -1
+🟢 [0x7FF00213]: addi x4, x0, 2047
+🟢 [0x00308F93]: addi x31, x1, 3
+🟢 [0x00410413]: addi x8, x2, 4
+🟢 [0x00820813]: addi x16, x4, 8
+🟢 [0x01040893]: addi x17, x8, 16
+🟢 [0xFF040893]: addi x17, x8, -16
+🟢 [0x80040893]: addi x17, x8, -2048
+🟢 [0x0AA00093]: addi x1, x0, 170
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
+
+No hay test nuevos. Los antiguos se siguen pasando sin problemas:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc --test rv-dasm-03.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./rv-dasm-03
+
+running 9 tests
+test test_get_imm12 ... ok
+test test_get_opcode ... ok
+test test_get_func7 ... ok
+test test_get_func3 ... ok
+test test_get_rs1 ... ok
+test test_get_rd ... ok
+test test_get_rs2 ... ok
+test test_is_type_i ... ok
+test test_sign_ext ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
 
 (DEBUG)  
 🚧 TODO 🚧
