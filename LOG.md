@@ -1859,6 +1859,41 @@ Caracter 7: ─
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
 ```
 
+* Ejemplo: **char-04.rs**
+
+Este es el mismo ejemplo, pero empleando lo que ya sabemos: arrays y bucle for...
+
+```rust
+//-- Probando caracteres unicode
+
+fn main() {
+
+    let chars = [
+        'a', // Letra a
+        'ñ', // Letra ñ
+        'ü', // Letra ü
+        '😊', // Emoji
+        '🟢', // Círculo verde
+        '🚀', // Cohete
+        '─'  // Línea horizontal
+    ];
+
+    //-- Imprimir los caracteres
+    for c in chars.iter() {
+        print!("{} ", c);
+    }
+    println!();    
+}
+``` 
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc char-04.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./char-04 
+a ñ ü 😊 🟢 🚀 ─ 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
+```
 
 
 (DEBUG)  
