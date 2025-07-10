@@ -1296,6 +1296,26 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-09$
 
 ## 2025-07-10
 
+Sigo con **rv-dasm.rs**. Ya he metido los tests de todas las funciones creadas
+
+```rust
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc --test rv-dasm.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./rv-dasm 
+
+running 7 tests
+test test_get_func3 ... ok
+test test_get_func7 ... ok
+test test_get_opcode ... ok
+test test_get_imm12 ... ok
+test test_get_rd ... ok
+test test_get_rs1 ... ok
+test test_get_rs2 ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
+
 
 
 (DEBUG)  
