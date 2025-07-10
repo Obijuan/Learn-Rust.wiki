@@ -2059,7 +2059,37 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 
 * Ejemplo: **cad-05.rs**
 
-(Cadenas devueltas por una función)  
+La cadena la crea la función, y devuelve la referencia. Como es estática no se elimina nunca de memoria
+
+```rust
+//-- Funcion que devuelve una cadena
+//-- La cadena devuelta debe ser estática
+//-- Es una referencia que nunca se libera
+//-- y por tanto no desaparece al acabar la función
+fn saludo_formal(formal: bool) -> &'static str {
+    if formal {
+        "Hola, ¿cómo está usted?"
+    } else {
+        "🟢¡Holi!!!🙂"
+    }
+}
+
+
+fn main() {
+
+    println!("{}", saludo_formal(true));    
+
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc cad-05.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-05 
+Hola, ¿cómo está usted?
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
 
 
 
