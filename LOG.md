@@ -2149,6 +2149,43 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-07
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+* Ejemplo: **cad-08.rs**
+
+En este ejemplo hacemos una función de conversión de entero a string. La función toma un valor y devuelve una cadena dinámica con ese valor convertido a cadena. Esta cadena llega al programa principal y se imprime. Esto es la base para el desensamblador
+
+```rust
+fn int_to_str(value: i32) -> String {
+//------------------------------------------
+//-- Convertir un numero a una cadena
+//-- ENTRADA: valor
+//-- SALIDA: Cadena
+//-----------------------------------------
+    format!("{}", value)
+}
+
+fn main() {
+
+    //-- Convertir un entero
+    let cad = int_to_str(255);
+
+    //-- Imprimirlo
+    println!("{}", cad)
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc cad-08.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-08 
+255
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
+
+## rv-dasm
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
