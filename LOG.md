@@ -2057,6 +2057,11 @@ Valor de cad1: 🟢Hola!!🙂
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+* Ejemplo: **cad-05.rs**
+
+(Cadenas devueltas por una función)  
+
+
 
 
 
