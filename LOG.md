@@ -1553,8 +1553,74 @@ Array: [10, 20, 30, 40, 50]
 Longitud: 5
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
 ```
+## rv-dasm
 
+Voy a refactorizar algunas funciones, según voy a prendiendo cosas de rust
 
+* **rv-dasm-02.rs**
+
+He creado esta función:
+
+```rust
+fn is_type_i(opcode: u32) -> bool {
+//────────────────────────────────────────────────
+// Entrada: opcode RISC-V
+// Salida: true si es una instrucción tipo I
+//────────────────────────────────────────────────
+    //-- Las instrucciones de tipo I son bien las de tipo
+    //-- aritmético (ADDI, ANDI, ORI,...) o las de LOAD (LW, LH, LB,...)
+    if opcode == OPCODE_I_ARITH || opcode == OPCODE_I_LOAD {
+        true
+    } else {
+        false
+    }
+}
+```
+
+Observamos que if ex **una expresión**. No hay `;` tras true y false. Lo que hace `if` es devolver uno de los dos valores. Ese valor devuelto es el que la propia función, a su vez, devuelve. Al ser los if expresiones, se puede **retornar**, asignar,...
+
+Esta es la función de pruebas:
+
+```rust
+#[test]
+fn test_is_type_i() {
+  //-- Test de la función is_type_i
+
+  //-- Tipos correctos
+  assert!(is_type_i(OPCODE_I_ARITH));
+  assert!(is_type_i(OPCODE_I_LOAD));
+  assert!(is_type_i(0x13));  //-- ADDI
+  assert!(is_type_i(0x03));  //-- LW
+
+  //-- Tipos incorrectos
+  assert!(!is_type_i(0x00));
+  assert!(!is_type_i(0x01));
+  assert!(!is_type_i(0x02));
+  assert!(!is_type_i(0x04));
+  assert!(!is_type_i(0xFF));
+}
+```
+
+Pasamos los tests completos:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./rv-dasm-02 
+
+running 9 tests
+test test_get_func3 ... ok
+test test_get_imm12 ... ok
+test test_get_func7 ... ok
+test test_get_opcode ... ok
+test test_get_rd ... ok
+test test_get_rs1 ... ok
+test test_get_rs2 ... ok
+test test_is_type_i ... ok
+test test_sign_ext ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
+```
 
 (DEBUG)  
 🚧 TODO 🚧
