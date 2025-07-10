@@ -2031,6 +2031,33 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-03
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+* Ejemplo: **char-04.rs**
+
+Las cadenas se pueden definir como **estáticas**. Esto significa que nunca se van a modificar a lo largo del programa, y por tanto el compilador las puede guardar en el mismo fichero que el ejecutable. Son como código máquina
+
+Esto nos interesará cuando creemos funciones que devuelvan una cadena. La cadena debe ser estática para indicar que no se puede eliminar (no está guardada por tanto en la pila que va y viene con las funciones, sino que está en una zona fija de memoria)
+
+```rust
+fn main() {
+
+    //-- Cadena estática
+    let cad1: &'static str = "🟢Hola!!🙂";
+
+    //-- Imprimir la cadena
+    println!("Valor de cad1: {}", cad1);
+}
+```
+
+* **Resultado**: El esperado:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc cad-04.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-04 
+Valor de cad1: 🟢Hola!!🙂
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
+
+
 
 
 (DEBUG)  
