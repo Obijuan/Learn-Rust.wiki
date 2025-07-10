@@ -1315,8 +1315,35 @@ test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
+## Instrucciones if
 
+Para seguir con el desensamblador tengo que aprender las instrucciones if en rust. Son similares al resto de lenguajes
 
+* *if-01.rs**
+
+```rust
+//-- Probando las condicionales
+
+fn main() {
+
+    let a = 10;
+
+    if a == 10 {
+        println!("a es igual a 10");
+    } else {
+        println!("a es DISTINTO DE 10");
+    }
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc if-01.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./if-01 
+a es igual a 10
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
 
 (DEBUG)  
 🚧 TODO 🚧
