@@ -1895,6 +1895,40 @@ a ñ ü 😊 🟢 🚀 ─
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
 ```
 
+## Caracteres ASCII
+
+También es posible trabajar directamente con caracteres ASCII. El tipo usado es `u8`. Para definir caracteres ASCII usando literales hay que poner el prefijo `b`. Por ejemplo: b'a', b'0', b'A'...
+
+Para imprimir un elmento `u8` como carácter ascii hay que transformarlo en char usando `as`
+
+* Ejemplo **char-05.rs**
+
+```rust
+
+fn main() {
+
+   //-- Ejemplo de caracter ascii
+   let char1: u8 = b'a';
+
+   //-- Tamaño de char1
+   println!("Tamaño de char1: {} byte", std::mem::size_of_val(&char1));
+
+   //
+   println!("Valor de char1: {}", char1);
+   println!("Impresión como carácter: {}", char1 as char);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc char-05.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./char-05
+Tamaño de char1: 1 byte
+Valor de char1: 97
+Impresión como carácter: a
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
 
 (DEBUG)  
 🚧 TODO 🚧
