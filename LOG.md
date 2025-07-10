@@ -1758,6 +1758,38 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 
 Voy a empezar a trabajar con cadenas en Rust. Necesito que la salida del desensamblador sea una cadena, que luego se puede imprimir o no... lo bueno de separarlo así es que puedo hacer funciones de test para comprobar las diferentes familias de instrucciones. Ahora no se puede porque sólo se llevan a la consola
 
+## Caracteres
+
+Pero primero vamos con lo básico: caracteres
+
+Empezamos por lo más básico: Definir una variable de tipo caracter e imprimirla:
+
+* **char-01.rs**
+
+```rust
+//-- Pruebas con el tipo char
+
+fn main() {
+
+    //-- Variable de tipo char
+    let a: char = 'a';
+
+    println!("El valor de a es: {}", a);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc char-01.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./char-01 
+El valor de a es: a
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
+```
+
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
