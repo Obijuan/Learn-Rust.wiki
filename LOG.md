@@ -1967,7 +1967,31 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 
 * Ejemplo **char-02.rs**
 
+No es necesario indicar el tipo `&str` explícitamente al crear la cadena, porque rust lo induce
 
+```rust
+//-- Ejemplos de cadenas
+
+fn main() {
+
+    let cad1  = "🟢Hola!!🙂";
+    let cad2  = "Holi!";
+
+    //-- Imprimir las cadenas
+    println!("Valor de cad1: {}", cad1);
+    println!("Valor de cad2: {}", cad2);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc cad-02.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-02 
+Valor de cad1: 🟢Hola!!🙂
+Valor de cad2: Holi!
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
+```
 
 (DEBUG)  
 🚧 TODO 🚧
