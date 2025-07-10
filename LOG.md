@@ -1622,6 +1622,63 @@ test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
 ```
 
+## Bucles for
+
+Los arrays se recorren muy fácilmente con los bucles for:
+
+* **for-01.rs**
+
+```rust
+//-- Pruebas con arrays y bucles 
+
+fn main() {
+
+    //-- Array de 5 elementos
+    let a = [10, 20, 30, 40, 50];
+
+    //-- Imprimir el array completo
+    println!("Array: {:?}", a);
+
+    //-- Imprimir longitud del array
+    println!("Longitud: {}", a.len());
+
+    //-- Recorrer el array imprimiendo cada elemento
+    for element in a.iter() {
+        println!("Elemento: {}", element);
+    }   
+
+    //-- Recorrer el array usando el índice
+    for i in 0..a.len() {
+        println!("Elemento {} --> {}", i, a[i]); 
+    }
+
+}
+```
+
+Podemos acceder directamente al elemento, usando el **interador**  .iter(). O bien podemos utilizar el índice, desde un valor inicial (0) hasta uno final (excluido). Esto de denominan rangos (Range)
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc for-01.rs
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./for-01 
+Array: [10, 20, 30, 40, 50]
+Longitud: 5
+Elemento: 10
+Elemento: 20
+Elemento: 30
+Elemento: 40
+Elemento: 50
+Elemento 0 --> 10
+Elemento 1 --> 20
+Elemento 2 --> 30
+Elemento 3 --> 40
+Elemento 4 --> 50
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
