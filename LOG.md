@@ -1930,6 +1930,45 @@ Impresión como carácter: a
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+## Cadenas
+
+Vamos a por las cadenas. El tipo básico que define las cadenas es &str (Referencia a cadena). Las cadenas literales se define utilizando las dobles comillas `"`
+
+* Ejemplo **cad-01.rs**
+
+```rust
+//-- Ejemplos de cadenas
+
+fn main() {
+
+    //-- El tipo basico de las cadenas es &str
+    //-- (Referencia a una cadena)
+    //-- Las cadenas se define en utf8, y pueden contener
+    //-- cualquier caracter unicode
+
+    let cad1: &str = "🟢Hola!!🙂";
+    let cad2: &str = "Holi!";
+
+    //-- Imprimir las cadenas
+    println!("Valor de cad1: {}", cad1);
+    println!("Valor de cad2: {}", cad2);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc cad-01.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-01 
+Valor de cad1: 🟢Hola!!🙂
+Valor de cad2: Holi!
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
+```
+
+* Ejemplo **char-02.rs**
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
