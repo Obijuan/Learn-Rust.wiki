@@ -1477,6 +1477,84 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
 El siguiente paso es construir un array de constantes, con las instrucciones a desensamblar, y recorrerlo...
+Pero primero hay que saber más sobre arrays
+
+## Arrays
+
+* **array-01.rs**
+
+Ejemplo de construcción de un array, y de impresión de sus elementos
+
+```rust
+//-- Pruebas con arrays
+//-- Los arrays en rust tienen siempre tamaño fijo
+//-- y su tipo es homogéneo
+
+fn main() {
+
+    //-- Array de 5 elementos
+    let a = [10, 20, 30, 40, 50];
+
+    //-- Imprimir el array completo
+    //-- NOTA: hay que usar {:?} para imprimir arrays
+    println!("Array: {:?}", a);
+
+    //-- Acceder a los elementos individuales, mediante
+    //-- su índice que empieza por 0
+    println!("Elemento 0: {}", a[0]);
+    println!("Elemento 1: {}", a[1]);
+    println!("Elemento 2: {}", a[2]);
+    println!("Elemento 3: {}", a[3]);
+    println!("Elemento 4: {}", a[4]);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc array-01.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./array-01 
+Array: [10, 20, 30, 40, 50]
+Elemento 0: 10
+Elemento 1: 20
+Elemento 2: 30
+Elemento 3: 40
+Elemento 4: 50
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
+```
+
+* **array-02.rs**
+
+Para saber la longitud del array utilizamos el método **len()**
+
+```rust
+//-- Pruebas con arrays
+
+fn main() {
+
+    //-- Array de 5 elementos
+    let a = [10, 20, 30, 40, 50];
+
+    //-- Imprimir el array completo
+    println!("Array: {:?}", a);
+
+    //-- Imprimir longitud del array
+    println!("Longitud: {}", a.len());
+
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc array-02.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./array-02
+Array: [10, 20, 30, 40, 50]
+Longitud: 5
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
+```
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
