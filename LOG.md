@@ -1993,6 +1993,46 @@ Valor de cad2: Holi!
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ 
 ```
 
+* Ejemplo **char-03.rs**
+
+Las cadenas las podemos utilizar en las expresiones, como si fuesen variables normales. Lo que se devuelve es la referencia (el puntero a la cadena)
+
+```rust
+/-- Ejemplos de cadenas
+
+fn main() {
+
+    let formal = true;
+
+    //-- Cadena condicional
+
+    let saludo = if formal {
+        "Hola, ¿cómo está usted?"
+    } else {
+        "🟢¡Holi!!!🙂"
+    };
+
+
+    println!("{}", saludo);    
+}
+```
+
+* **Resultado**:
+
+Lo ejecutamos dos veces, cambiando en cada caso el valor de la variable `formal`. Vemos que efectivamente salen cadenas distintas
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc cad-03.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-03 
+Hola, ¿cómo está usted?
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc cad-03.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-03 
+🟢¡Holi!!!🙂
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
