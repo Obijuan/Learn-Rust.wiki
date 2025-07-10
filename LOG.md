@@ -1229,6 +1229,23 @@ Voy a continuar con el desensamblador de rv. Es momento de añadir algunas funci
 
 ```rust
 #[test]
+fn test_get_opcode() {
+    //-- Test de la función get_opcode
+
+    //-- Instrucciones reales
+    assert_eq!(get_opcode(0x0000_0013), 0x13);
+    assert_ne!(get_opcode(0x0000_0013), 0x00);
+    assert_eq!(get_opcode(0x0aa0_0093), 0x13);
+
+    //-- Instrucciones inventadas
+    assert_eq!(get_opcode(0xffff_ffff), 0x7f);
+    assert_eq!(get_opcode(0x0000_0000), 0x00);
+    assert_eq!(get_opcode(0xaaaa_aaaa), 0x2a);
+    assert_eq!(get_opcode(0x0000_0000_0000_0000__0000_00000_0000001), 0x01);
+    assert_eq!(get_opcode(0x0000_0000 | 0b0000001), 0x01);
+}
+
+#[test]
 fn test_get_rd() {
     //-- Test de la función get_rd
 
@@ -1276,6 +1293,10 @@ test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-09$
 ```
+
+## 2025-07-10
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
