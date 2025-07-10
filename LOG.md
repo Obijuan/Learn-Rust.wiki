@@ -1754,6 +1754,10 @@ test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+## Cadenas
+
+Voy a empezar a trabajar con cadenas en Rust. Necesito que la salida del desensamblador sea una cadena, que luego se puede imprimir o no... lo bueno de separarlo así es que puedo hacer funciones de test para comprobar las diferentes familias de instrucciones. Ahora no se puede porque sólo se llevan a la consola
+
 (DEBUG)  
 🚧 TODO 🚧
 
