@@ -2091,8 +2091,30 @@ Hola, ¿cómo está usted?
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+* Ejemplo: **cad-06.rs**
 
+Normalmente se usan cadenas dinámicas, que se guardan en el heap. Se le pide espacio de memoria al sistema operativo y se coloca la cadena ahí. Luego se pasa como referencia. Cuando se deja de usar la cadena se libera el espacio. Todo esto está dentro de la biblioteca **std**
 
+Este programa crea una cadena dinámica, la imprime, y luego se libera. Esta liberación se hace automáticamente una vez se sale del ámbito de main
+
+```rust
+fn main() {
+
+    //-- Crear una cadena dinámica
+    let cad1 = String::from("🟢¡Holi!!!🙂");
+
+    //-- Imprimirla
+    println!("{}", cad1);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-06 
+🟢¡Holi!!!🙂
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
 
 
 (DEBUG)  
