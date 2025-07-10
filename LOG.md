@@ -2184,7 +2184,138 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 
 ## rv-dasm
 
+Con todo lo aprendido ya está creada la primera versión de la función get_inst_string() para obtener la cadena asociada a un código máquina. Ahora ya se pueden hacer pruebas específicas. Todo lo relacionado con la instrucción addi se ha llevado a la función de test: test_get_instr_string_addi()
 
+* **rv-dasm-04.rs**
+
+El programa principal ahora sólo prueba dos instrucciones addi (el resto están en la función de prueba)
+
+(No se muestra el código completo)  
+
+```rust
+fn get_instr_string(inst: u32) -> String {
+
+    //-- Extraer el opcode de la instrucción  
+    let opcode = get_opcode(inst);
+
+    //-- Comprobar el tipo de instrucción que es, según el opcode
+    if is_type_i(opcode) {
+
+        //-- Sabemos el formato, podemos obtener todos los campos
+        let rd = get_rd(inst);
+        let func3 = get_func3(inst);
+        let rs1 = get_rs1(inst);
+        let imm = get_imm12(inst);
+
+        //-- Distinguir entre el tipo I de instruccion:
+        //--   - Instrucciones aritmeticas (ADDI, ANDI, ORI,...)
+        //--   - Instrucciones de carga (LW, LH, LB,...)
+        if opcode == OPCODE_I_ARITH {
+
+            //-- Según el campo func3, podemos distinguir
+            //-- entre las diferentes instrucciones aritméticas
+            if func3 == FUNC3_I_ADDI {
+                format!("addi x{}, x{}, {}", rd, rs1, imm as i32)
+            } else {
+                String::from(" * Instrucción: I-ARITH DESCONOCIDA")
+            }
+
+        } else if opcode == OPCODE_I_LOAD {
+            format!("     * I-LOAD: x{} = Mem[x{} + {:#X}]", rd, rs1, imm)
+        } else {
+            println!("   - Instrucción: DESCONOCIDA");
+            print_fields(inst);
+            String::from("DESCONOCIDA")
+        }
+
+    } else {
+        println!("   - Instrucción: DESCONOCIDA");
+        print_fields(inst);
+        String::from("DESCONOCIDA")
+    }
+}
+
+
+//────────────────────────────────────────────────
+//  PROGRAMA PRINCIPAL
+//────────────────────────────────────────────────
+fn main() {
+
+    //-- Instrucciones RISC-V a desensamblar
+    let insts = [
+        0x00100093, // addi x1, x0, 1
+        0x00200113, // addi x2, x0, 2   
+    ];
+
+
+    for i in 0..insts.len() {
+
+        let machine_code: u32 = insts[i];
+
+        //-- Pasar la instruccion a String
+        let inst: String = get_instr_string(insts[i]);
+
+        //-- Imprimirla!
+        println!("🟢 [{machine_code:#010X}]: {inst}");
+
+    }
+}
+```
+Este es el **resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc rv-dasm-04.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./rv-dasm-04 
+🟢 [0x00100093]: addi x1, x0, 1
+🟢 [0x00200113]: addi x2, x0, 2
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
+
+Y esta es la función de test:
+
+```rust
+#[test]
+fn test_get_instr_string_addi() {
+    //-- Test de la funcion get_instr_string
+    //-- Instrucciones addi 
+
+    assert_eq!(get_instr_string(0x00000013), "addi x0, x0, 0");
+    assert_eq!(get_instr_string(0x00100093), "addi x1, x0, 1");
+    assert_eq!(get_instr_string(0x00200113), "addi x2, x0, 2");
+    assert_eq!(get_instr_string(0xfff00193), "addi x3, x0, -1");
+    assert_eq!(get_instr_string(0x7ff00213), "addi x4, x0, 2047");
+    assert_eq!(get_instr_string(0x00308f93), "addi x31, x1, 3");
+    assert_eq!(get_instr_string(0x00410413), "addi x8, x2, 4");
+    assert_eq!(get_instr_string(0x00820813), "addi x16, x4, 8");
+    assert_eq!(get_instr_string(0x01040893), "addi x17, x8, 16");
+    assert_eq!(get_instr_string(0xff040893), "addi x17, x8, -16");
+    assert_eq!(get_instr_string(0x80040893), "addi x17, x8, -2048");
+    assert_eq!(get_instr_string(0x0aa00093), "addi x1, x0, 170");    
+}
+```
+
+Resultado de las pruebas:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ rustc --test rv-dasm-04.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./rv-dasm-04 
+
+running 10 tests
+test test_get_func7 ... ok
+test test_get_func3 ... ok
+test test_get_rd ... ok
+test test_get_opcode ... ok
+test test_get_imm12 ... ok
+test test_get_instr_string_addi ... ok
+test test_get_rs1 ... ok
+test test_get_rs2 ... ok
+test test_is_type_i ... ok
+test test_sign_ext ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
 
 (DEBUG)  
 🚧 TODO 🚧
