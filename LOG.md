@@ -2116,6 +2116,38 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-06
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+* Ejemplo: **cad-07.rs**
+
+En este ejemplo se crean 2 ámbito: el global de main, y uno dentro de este. En cada ámbito se crea una cadena dinámicamente. Al salir del ámbito interior, la variable cad2 desaparece, y rust libera el espacio. Esto se hace automáticamente en tiempo de compilación. Es posible porque se siguen unas reglas básicas, y rust es capaz de determina cuándo se crea la cadena y cuándo se deja de usar
+
+```rust
+fn main() {
+
+    //-- Crear una cadena dinámica
+    let cad1 = String::from("🟢¡Holi!!!🙂");
+
+    //-- Nuevo ámbito
+    {
+        //-- Crear otra cadena dinamica
+        let cad2 = String::from("🟢Cadena 2");
+
+        println!("{}", cad2)
+    } //-- Aquí cad2 desaparece, y el espacio se libera
+
+    //-- Imprimir la otra cadena
+    println!("{}", cad1);
+
+} //-- Aquí cad1 desaparece, liberando el espacio
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$ ./cad-07 
+🟢Cadena 2
+🟢¡Holi!!!🙂
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
+```
 
 (DEBUG)  
 🚧 TODO 🚧
