@@ -2317,6 +2317,14 @@ test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fin
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-10$
 ```
 
+# 2025-07-12
+
+El desensamblador lo he renombrado a icerv-dasm y me lo he llevado a su propio repositorio:
+
+https://github.com/Obijuan/icerv-dasm
+
+Ahí ya puedo utilizar la extensión de rust sin problemas. El desarrollo lo continuo por allí, aunque las cosas que voy probando y aprendiendo las pondré en este log
+
 (DEBUG)  
 🚧 TODO 🚧
 
