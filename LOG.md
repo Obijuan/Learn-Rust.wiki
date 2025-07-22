@@ -2512,9 +2512,62 @@ Valor3: 2
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ 
 ```
 
-Estos valores los podemos asignar como nosotros queramos... lo cual es MUY MUY interesante...
+Estos valores los podemos asignar como nosotros queramos... lo cual es MUY MUY interesante... Por ejemplo puede servir para codificar los opcodes del RISCV
 
+* **enum-05.rs**
 
+```rust
+//-- Pruebas de los tipos enumerados
+
+//-- Enumerado para los opcodes de un RISC-V
+enum Opcode {
+    TipoR = 0b_01100_11,
+    TipoS = 0b_01000_11,
+    TipoB = 0b_11000_11,
+    TipoUlui = 0b_01101_11,
+    TipoUauipc = 0b_00101_11,
+    TipoJjal = 0b_11011_11,
+    TipoJjalr = 0b_11001_11,
+    TipoEcallEbreak = 0b_11100_11,
+}
+
+fn main() {
+
+    //-- Print Opcodes
+    println!("");
+    println!("Opcodes RISC-V:");
+    println!("──────────────");
+    println!("🟢 Tipo-R: {:#04X}", Opcode::TipoR as u8);
+    println!("🟢 Tipo-S: {:#04X}", Opcode::TipoS as u8);
+    println!("🟢 Tipo-B: {:#04X}", Opcode::TipoB as u8);
+    println!("🟢 Tipo-U-lui: {:#04X}", Opcode::TipoUlui as u8);
+    println!("🟢 Tipo-U-auipc: {:#04X}", Opcode::TipoUauipc as u8);
+    println!("🟢 Tipo-J-jal: {:#04X}", Opcode::TipoJjal as u8);
+    println!("🟢 Tipo-J-jalr: {:#04X}", Opcode::TipoJjalr as u8);
+    println!("🟢 TipoEcallEbreak: {:#04X}", Opcode::TipoEcallEbreak as u8);
+    println!("");   
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ rustc enum-05.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ ./enum-05 
+
+Opcodes RISC-V:
+──────────────
+🟢 Tipo-R: 0x33
+🟢 Tipo-S: 0x23
+🟢 Tipo-B: 0x63
+🟢 Tipo-U-lui: 0x37
+🟢 Tipo-U-auipc: 0x17
+🟢 Tipo-J-jal: 0x6F
+🟢 Tipo-J-jalr: 0x67
+🟢 TipoEcallEbreak: 0x73
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ 
+```
 
 (DEBUG)  
 🚧 TODO 🚧
