@@ -2425,7 +2425,57 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$
 
 Ahora ya sí se imprimen los valores enumerados. ¡Me encanta Rust!. Ahora ya sí que lo voy entendiendo! El atributo derive lo que hace es "derivar" el interfaz Debug para la estructura/tipo enumerado definido. El compilador simplemente añade su implementación, y ya está...
 
+* **enum-03.rs**
 
+```rust
+//-- Pruebas de los tipos enumerados
+
+//-- Definimos un enumerado simple
+enum Test {
+    Valor1,
+    Valor2,
+    Valor3,
+}
+
+fn main() {
+    let a:Test = Test::Valor1;
+
+    //-- Imprimir el tipo enumerado
+    //-- Con match podemos hacer una cosa u otra en función
+    //-- del valor de la variable
+    match a {
+        Test::Valor1 => println!("El valor es Valor1"),
+        Test::Valor2 => println!("El valor es Valor2"),
+        Test::Valor3 => println!("El valor es Valor3"),
+    }
+}
+```
+
+Este es el resultado:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ rustc  enum-03.rs 
+warning: variants `Valor2` and `Valor3` are never constructed
+ --> enum-03.rs:6:5
+  |
+4 | enum Test {
+  |      ---- variants in this enum
+5 |     Valor1,
+6 |     Valor2,
+  |     ^^^^^^
+7 |     Valor3,
+  |     ^^^^^^
+  |
+  = note: `#[warn(dead_code)]` on by default
+
+warning: 1 warning emitted
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ ./enum-03 
+El valor es Valor1
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ 
+```
+
+El warning es debido a que no se están usando todos los tipos definidos. NO tiene mayor importancia
 
 (DEBUG)  
 🚧 TODO 🚧
