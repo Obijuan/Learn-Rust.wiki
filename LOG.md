@@ -2329,6 +2329,63 @@ Ahí ya puedo utilizar la extensión de rust sin problemas. El desarrollo lo con
 
 Voy a seguir aprendiendo cosas y documentándolas aquí. Todo lo aprendido lo iré incorporando al desensamblador del RV
 
+## Tipos enumerados
+
+* **enum-01.rs**
+
+Vamos a hacer pruebas con los tipos enumerados. Empezamos por este programa, donde definimos el tipo enumerado `Test`, y creamos una variable de este tipo... el problema surge a la hora de imprimir su valor para depurar
+
+```rust
+//-- Pruebas de los tipos enumerados
+
+//-- Definimos un enumerado simple
+enum Test {
+    Valor1,
+    Valor2,
+    Valor3,
+}
+
+fn main() {
+    let a = Test::Valor1;
+
+    //-- Los enumerados por defecto NO se pueden imprimir
+    //-- Este codigo da un error de compilación 
+    //-- Con :? se pueden imprimir variables para depuración
+    println!("El valor de 'a' es: {:?}", a);
+}
+``` 
+
+Este programa produce un error de compilación porque la macro println!() no sabe cómo imprimir el tipo de numerado. El patrón `:?` indica a la macro que se quiere imprimir una variable especial, en modo depuración
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ rustc  enum-01.rs 
+error[E0277]: `Test` doesn't implement `Debug`
+  --> enum-01.rs:16:42
+   |
+16 |     println!("El valor de 'a' es: {:?}", a);
+   |                                          ^ `Test` cannot be formatted using `{:?}`
+   |
+   = help: the trait `Debug` is not implemented for `Test`
+   = note: add `#[derive(Debug)]` to `Test` or manually `impl Debug for Test`
+   = note: this error originates in the macro `$crate::format_args_nl` which comes from the expansion of the macro `println` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: consider annotating `Test` with `#[derive(Debug)]`
+   |
+4  + #[derive(Debug)]
+5  | enum Test {
+   |
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0277`.
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ 
+```
+
+El error da la solución... Para poder imprimir el tipo enumerado hay que añadir `#[derive(Debug)] que lo que hace es ampliar este tipo enumerado añadiendo los métodos necesarios para poderlo imprimir con `:?`
+
+* **enum-02.rs**
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
