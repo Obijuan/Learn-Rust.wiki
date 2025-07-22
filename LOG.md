@@ -2324,6 +2324,10 @@ El desensamblador lo he renombrado a icerv-dasm y me lo he llevado a su propio r
 https://github.com/Obijuan/icerv-dasm
 
 Ahí ya puedo utilizar la extensión de rust sin problemas. El desarrollo lo continuo por allí, aunque las cosas que voy probando y aprendiendo las pondré en este log
+ 
+# 2025-07-22
+
+Voy a seguir aprendiendo cosas y documentándolas aquí. Todo lo aprendido lo iré incorporando al desensamblador del RV
 
 (DEBUG)  
 🚧 TODO 🚧
