@@ -2477,6 +2477,45 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$
 
 El warning es debido a que no se están usando todos los tipos definidos. NO tiene mayor importancia
 
+* **enum-04.rs**
+
+Los tipos enumerados tiene un valor entero asignado, que por defecto empieza en 0. Lo podemos utilizar convirtiéndolo a i32
+
+```rust
+//-- Pruebas de los tipos enumerados
+
+//-- Definimos un enumerado simple
+enum Test {
+    Valor1,  //-- Valor 0
+    Valor2,  //-- Valor 1
+    Valor3,  //-- Valor 2
+}
+
+fn main() {
+
+    //-- Los tipos enumerados tiene valores por defecto (son numeros)
+    //-- Podmeos usar su valor cambiando al tipo i32
+    println!("Valor1: {}", Test::Valor1 as i32);
+    println!("Valor2: {}", Test::Valor2 as i32);
+    println!("Valor3: {}", Test::Valor3 as i32);
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ rustc enum-04.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ ./enum-04 
+Valor1: 0
+Valor2: 1
+Valor3: 2
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ 
+```
+
+Estos valores los podemos asignar como nosotros queramos... lo cual es MUY MUY interesante...
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
