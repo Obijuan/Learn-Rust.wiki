@@ -2384,6 +2384,47 @@ El error da la solución... Para poder imprimir el tipo enumerado hay que añadi
 
 * **enum-02.rs**
 
+```rust
+//-- Pruebas de los tipos enumerados
+
+//-- Definimos un enumerado simple
+
+//-- Con este atributo el compilador añade los métodos necesarios al 
+//-- tipo Test para que se pueda imprimir
+//-- Este atributo sólo afecta al enum Test
+#[derive(Debug)]
+enum Test {
+    Valor1,
+    Valor2,
+    Valor3,
+}
+
+fn main() {
+    let a = Test::Valor1;
+    let b = Test::Valor2;
+    let c = Test::Valor3;
+
+    //-- Imprimir el tipo enumerado
+    //-- Ahora ya NO da error
+    println!("El valor de 'a' es: {:?}", a);
+    println!("El valor de 'b' es: {:?}", b);
+    println!("El valor de 'c' es: {:?}", c);
+}
+```
+
+Este es el resultado:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ rustc  enum-02.rs 
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ ./enum-02 
+El valor de 'a' es: Valor1
+El valor de 'b' es: Valor2
+El valor de 'c' es: Valor3
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ 
+```
+
+Ahora ya sí se imprimen los valores enumerados. ¡Me encanta Rust!. Ahora ya sí que lo voy entendiendo! El atributo derive lo que hace es "derivar" el interfaz Debug para la estructura/tipo enumerado definido. El compilador simplemente añade su implementación, y ya está...
+
 
 
 (DEBUG)  
