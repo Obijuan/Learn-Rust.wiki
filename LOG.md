@@ -2569,6 +2569,88 @@ Opcodes RISC-V:
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-22$ 
 ```
 
+# 2025-07-23
+
+## Tipos enumerados
+
+* **enum-06.rs**
+
+Voy a seguir haciendo pruebas con los tipos enumerados. Este es un tipo para representar los registros del RISC-V, y añadir un método para imprimirlos
+
+```rust
+//-- Pruebas de tipos enumerados
+
+//-- Tipo enumerado para representar un registro RISCV
+//-- Hay que implementar la interfaz Clone y Copy para
+//-- pasar el valor por copia a la funcion as_str()
+#[derive(Clone, Copy)] 
+enum Reg {
+    X0,
+    X1,
+    X2,
+    X3,
+    X4,
+    X5,
+    X6,
+    X7,
+    X8,
+    X9,
+    X10,
+    X11,
+    X12,
+    X13,
+    X14,
+    X15,
+    X16,
+    X17,
+    X18,
+    X19,
+    X20,
+    X21,
+    X22,
+    X23,
+    X24,
+    X25,
+    X26,
+    X27,
+    X28,
+    X29,
+    X30,
+    X31,
+}    
+
+impl Reg {
+    //-- Convertir el registro a cadena
+    fn as_str(&self) -> String {
+        format!("x{}", *self as u8)
+    }
+}
+
+fn main() {
+    //-- Imprimir el valor de un registro
+    let r= Reg::X10;
+    println!("Registro {}", r.as_str());
+}   
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-23$ rustc enum-06.rs 
+warning: multiple variants are never constructed
+  --> enum-06.rs:8:5
+   |
+7  | enum Reg {
+   |      --- variants in this enum
+8  |     X0,
+[...] Muchos Warnings
+warning: 1 warning emitted
+
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-23$ ./enum-06 
+Registro x10
+obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-23$ 
+```
+
 (DEBUG)  
 🚧 TODO 🚧
 
