@@ -2738,7 +2738,34 @@ obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-23$ ./enum-07
 addi x1, x2, 10
 obijuan@JANEL:~/Develop/Learn-Rust/wiki/Log/2025-07-23$
 ```
+# 2025-08-07
 
+Ya tengo una primera versión del desensamblador icerv-dasm. También lo estoy utilizando para aprender cosas de rust, que no estoy documentando aquí. Los tipos enumerados ya los tengo controlados
+
+Los ejemplos a partir de ahora los voy a poner en un directorio que cuelgue del home del repositiorio, para poder ejecutarlos fácilmente con el plugin de rust del vscode. He descubierto que se pueden tener todos los ejecutables de rust que quieras si se meten en el directorio src/bin/...  Se trataría de un paquete rust con mucho ejecutables, todos los que queramos. 
+
+He creado el primer ejemplo hola mundo. La estrucutra es la siguiente:
+
+```bash
+learn-examples/
+├── Cargo.lock
+├── Cargo.toml
+├── src
+│   ├── bin
+│   │   └── 2025-08-07-ex01-test.rs
+│   └── main.rs
+└── target
+```
+
+A partir de ahora se ejecutarán los ejemplos desde el vscode, pero se podría hacer así desde el terminal:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ cargo run --bin 2025-08-07-ex01-test
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/2025-08-07-ex01-test`
+Test!!!!
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$
+```
 
 (DEBUG)  
 🚧 TODO 🚧
