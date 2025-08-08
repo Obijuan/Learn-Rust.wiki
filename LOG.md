@@ -2766,6 +2766,78 @@ obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ cargo run --bin 2025-08-07-ex
 Test!!!!
 obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$
 ```
+# 2025-08-08
+
+## Panic
+
+* 2025-08-08-ex01-panic.rs
+
+Generación de una excepción para abortar
+
+```rust
+fn main()
+{
+    //-- Generar una excepción para abortar
+    panic!("😱😱😱😱😱😱Abortado!");
+}
+```
+
+* **Resultado**:
+
+```bash
+ *  Executing task: cargo run --package learn-examples --bin 2025-08-08-ex01-panic 
+
+   Compiling learn-examples v0.1.0 (/home/obijuan/Develop/Learn-Rust/learn-examples)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running `target/debug/2025-08-08-ex01-panic`
+
+thread 'main' panicked at src/bin/2025-08-08-ex01-panic.rs:5:5:
+😱😱😱😱😱😱Abortado!
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/std/src/panicking.rs:697:5
+   1: core::panicking::panic_fmt
+             at /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/panicking.rs:75:14
+   2: _2025_08_08_ex01_panic::main
+             at ./src/bin/2025-08-08-ex01-panic.rs:5:5
+   3: core::ops::function::FnOnce::call_once
+             at /home/obijuan/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+```
+
+## Option
+
+Ahora que los enumerados los tengo controlados, es el momento de aprender un poco más sobre **Option**. Es un enumerado que tiene 2 posibles valores: Some() y None, para indicar un resultado opcional. Si el enumerado contiene valor, este está dentro de **Some()**
+
+Es un tipo que se usa muchísimo, y está definido en la biblioteca std, por lo que no hace falta usar use. Se puede usar directamente por defecto
+
+* 2025-08-08-ex02-option.rs
+
+En este ejemplo se asignan los dos valores, y se usa **unwrap()** para obtenerlos. Si existe el valor, unwrap lo devuelve, pero si NO existe se genera un **panic**
+
+```rust
+fn main()
+{
+    //-- Valor opcional. Asignado valor 5
+    let a: Option<u8> = Some(5);
+
+    //-- Valor opcional. Ninguno asignado
+    let b: Option<u8> = None;
+
+    //-- Con unwrap_or se optiene el valor
+    println!("🟢 Valor a: {}", a.unwrap());
+    println!("🟢 Valor b: {}", b.unwrap());
+}
+```
+* **Resultado**:
+
+```bash
+🟢 Valor a: 5
+
+thread 'main' panicked at src/bin/2025-08-08-ex02-option.rs:12:34:
+called `Option::unwrap()` on a `None` value
+[...]
+```
 
 (DEBUG)  
 🚧 TODO 🚧
