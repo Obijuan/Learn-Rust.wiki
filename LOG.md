@@ -3161,7 +3161,46 @@ Valor: 5
 
 ## Operador ?
 
+* **2025-08-08-ex10-option.rs**
 
+El operador ? es exactamente igual que el código anterior con match, pero más abreviado. Si la variable `a` es None, el operador ? retorna de la función devolviendo None
+
+```rust
+//-- Recibir un valor (opcional) e imprimir su valor
+//-- Se devuelve el propio valor recibido
+//-- Es una especie de funcion identidad
+fn id(a: Option<u8>) -> Option<u8> 
+{
+    //-- Obtener el valor de a, si existe
+    //-- De lo contrario se retorna None
+    let c = a?;
+    println!("Valor: {}", c);
+
+    return Some(c);
+}
+
+fn main()
+{
+    let a: Option<u8> = Some(5);
+    let b: Option<u8> = None;
+
+    //-- Imprimir el valor de a, si existe
+    id(a);
+
+    //-- Imprimir el valor de b, si existe
+    id(b);
+}
+```
+
+El resultado es exactamente igual que el caso anterior:
+
+```bash
+ *  Executing task: cargo run --package learn-examples --bin 2025-08-08-ex09-option 
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/2025-08-08-ex09-option`
+Valor: 5
+```
 
 
 (DEBUG)  
