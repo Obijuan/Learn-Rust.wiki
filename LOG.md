@@ -3203,6 +3203,11 @@ El resultado es exactamente igual que el caso anterior:
 Valor: 5
 ```
 
+## Tipo Result
+
+El tipo Result se utiliza muchísimo. Representa un valor que es correcto (OK) o bien se retorna un Error. O uno u otro. Y cada uno puede ser de un tipo diferente
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
