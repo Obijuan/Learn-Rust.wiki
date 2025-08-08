@@ -2983,6 +2983,99 @@ No asignado
 
 Voy a hacer lo ejemplos del libro **Practical Rust projects**. El código fuente está en este link: https://github.com/Apress/practical-rust-projects
 
+* **main.rs**
+
+```rust
+fn main() {
+
+    //-- Lectura del primer argumento
+    let msg = std::env::args().nth(1)
+        .expect("Mensaje NO especificado. Uso: catsay < mensaje >");
+    println!();
+    println!("🟢 Mensaje:");
+    println!("──────────────────────────────");
+    println!("{}", msg);
+    println!("──────────────────────────────");
+    println!();
+}
+```
+
+Si lo ejecutamos directamente desde visual code se produce una excepcion porque no se especifica el mensaje en los argumentos pasados
+
+```bash
+ *  Executing task: cargo run --package catsay --bin catsay 
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running `target/debug/catsay`
+
+thread 'main' panicked at src/main.rs:5:10:
+Mensaje NO especificado. Uso: catsay < mensaje >
+stack backtrace:
+[...]
+```
+
+Los argumentos se los pasamos a través de la línea de comandos. Este es el **resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/catsay$ cargo run -- "ola ke ase"
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/catsay 'ola ke ase'`
+
+🟢 Mensaje:
+──────────────────────────────
+ola ke ase
+──────────────────────────────
+
+obijuan@JANEL:~/Develop/Learn-Rust/catsay$ 
+```
+
+## Más sobre argumentos
+
+El método std::env::args() devuelve un iterador, que nos permite movernos por los argumentos. Vamos a hacer programas de prueba para trabajar con este iterador
+
+* **2025-08-08-ex07-args.rs**
+
+```rust
+fn main()
+{
+    //-- Obtener el iterador de los argumentos
+    let args = std::env::args();
+
+    println!("➡️ Argumentos:");
+    println!("  🟢 Cantidad: {}", args.len());
+    for arg in args {
+        println!("  🟢 Argumento: {}", arg);
+    }
+}
+```
+
+* **Resultado 1**: cuando se ejecuta directamente obtenemos esto:
+
+```bash
+*  Executing task: cargo run --package learn-examples --bin 2025-08-08-ex07-args 
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/2025-08-08-ex07-args`
+➡️ Argumentos:
+  🟢 Cantidad: 1
+  🟢 Argumento: target/debug/2025-08-08-ex07-args
+```
+
+Ahora le pasamos argumentos:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ cargo run --bin 2025-08-08-ex07-args -- hola como estas
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/2025-08-08-ex07-args hola como estas`
+➡️ Argumentos:
+  🟢 Cantidad: 4
+  🟢 Argumento: target/debug/2025-08-08-ex07-args
+  🟢 Argumento: hola
+  🟢 Argumento: como
+  🟢 Argumento: estas
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ 
+```
+
 (DEBUG)  
 🚧 TODO 🚧
 
