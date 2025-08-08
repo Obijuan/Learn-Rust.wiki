@@ -2906,6 +2906,44 @@ fn main()
 🟢 Valor b: Ningún valor asignado
 ```
 
+* 2025-08-08-ex05-option.rs
+
+La estructura **if let** es equivalente a **match**. Es más conveniente para usar con Option que match, pero son equivalentes
+
+```rust
+fn main()
+{
+    //-- Valor opcional. Asignado valor 5
+    let a: Option<u8> = Some(5);
+
+    //-- Ningún valor asignado
+    let b: Option<u8> = None;
+
+    //-- Comprobar todos los casos de a
+    if let Some(valor) = a {
+        println!("🟢 Valor a: {}", valor);
+    }
+    else {
+        println!("🟢 Valor a: Ningún valor asignado");
+    }
+
+    //-- Comprobar todos los casos de b
+    if let Some(valor) = b {
+        println!("🟢 Valor b: {}", valor);
+    }
+    else {
+        println!("🟢 Valor b: Ningún valor asignado");
+    }
+
+}
+```
+
+* **Resultado**:
+
+```bash
+🟢 Valor a: 5
+🟢 Valor b: Ningún valor asignado
+```
 
 
 (DEBUG)  
