@@ -3310,5 +3310,8 @@ Byte: 0x0
 
 (DEBUG)  
 🚧 TODO 🚧
+* Crear valores repetidos
 * Vector de cadenas
+* Ejemplos de métodos de vectores
+
 
