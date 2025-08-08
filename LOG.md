@@ -3111,6 +3111,59 @@ obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ cargo run --bin 2025-08-08-ex
 obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ 
 ```
 
+## Option
+
+* **2025-08-08-ex09-option.rs**
+
+Este es un ejemplo de Option, en el que se define una función identifidad que devuelve el mismo valor recibido, pero además lo imprime. Se utiliza un match según el caso. Si es `None` se retorna sin imprimir nada
+
+```rust
+//-- Recibir un valor (opcional) e imprimir su valor
+//-- Se devuelve el propio valor recibido
+//-- Es una especie de funcion identidad
+fn id(a: Option<u8>) -> Option<u8> 
+{
+    //-- Obtener el valor de a, si existe
+    //-- De lo contrario se retorna None
+    let c = match a {
+        Some(valor) => { valor }
+        None => return None
+    };
+
+    println!("Valor: {}", c);
+
+    return Some(c);
+}
+
+fn main()
+{
+    let a: Option<u8> = Some(5);
+    let b: Option<u8> = None;
+
+    //-- Imprimir el valor de a, si existe
+    id(a);
+
+    //-- Imprimir el valor de b, si existe
+    id(b);
+
+}
+```
+
+* **Resultado**:
+
+```bash
+ *  Executing task: cargo run --package learn-examples --bin 2025-08-08-ex09-option 
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/2025-08-08-ex09-option`
+Valor: 5
+```
+
+## Operador ?
+
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
