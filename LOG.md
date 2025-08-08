@@ -3207,6 +3207,42 @@ Valor: 5
 
 El tipo Result se utiliza muchísimo. Representa un valor que es correcto (OK) o bien se retorna un Error. O uno u otro. Y cada uno puede ser de un tipo diferente
 
+```rust
+fn main()
+{
+    let a: Result<u8,String> = Ok(5);
+    let b: Result<u8,String> = Err("Error".to_string());
+
+    match a {
+        Ok(value) => {
+            println!("Valor de a: {}", value);
+        }
+        Err(msg) => {
+            println!("Error: {}", msg);
+        }
+    }
+    
+
+    match b {
+        Ok(value) => {
+            println!("Valor de b: {}", value);
+        }
+        Err(msg) => {
+            println!("Valor de b: {}", msg);
+        }
+    }
+}
+```
+
+* **Resultado**:
+
+```bash
+*  Executing task: cargo run --package learn-examples --bin 2025-08-08-ex11-result 
+[...]
+Valor de a: 5
+Valor de b: Error
+```
+
 
 
 (DEBUG)  
