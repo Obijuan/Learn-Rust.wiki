@@ -2979,6 +2979,10 @@ No asignado
 [...]
 ```
 
+## Libro: Practical Rust projects
+
+Voy a hacer lo ejemplos del libro **Practical Rust projects**. El código fuente está en este link: https://github.com/Apress/practical-rust-projects
+
 (DEBUG)  
 🚧 TODO 🚧
 
