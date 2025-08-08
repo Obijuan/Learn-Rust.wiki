@@ -3243,7 +3243,41 @@ Valor de a: 5
 Valor de b: Error
 ```
 
+* **2025-08-08-ex12-result.rs**
 
+```rust
+fn id(a: Result<u8, &str>) -> Result<u8, &str> 
+{
+    let c = a?;
+
+    println!("Valor: {}", c);
+    return Ok(c);
+}
+
+fn main()
+{
+    let a: Result<u8, &str> = Ok(5);
+    let b: Result<u8, &str> = Err("Error");
+
+    id(a).expect("Panic!");
+    id(b).expect("panic!");
+}
+```
+
+* **Resultado**
+
+```bash
+ *  Executing task: cargo run --package learn-examples --bin 2025-08-08-ex12-result 
+
+   Compiling learn-examples v0.1.0 (/home/obijuan/Develop/Learn-Rust/learn-examples)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/2025-08-08-ex12-result`
+Valor: 5
+
+thread 'main' panicked at src/bin/2025-08-08-ex12-result.rs:15:11:
+panic!: "Error"
+[...]
+```
 
 (DEBUG)  
 🚧 TODO 🚧
