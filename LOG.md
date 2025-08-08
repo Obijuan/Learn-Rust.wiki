@@ -3195,10 +3195,11 @@ fn main()
 El resultado es exactamente igual que el caso anterior:
 
 ```bash
- *  Executing task: cargo run --package learn-examples --bin 2025-08-08-ex09-option 
+ *  Executing task: cargo run --package learn-examples --bin 2025-08-08-ex10-option 
 
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
-     Running `target/debug/2025-08-08-ex09-option`
+   Compiling learn-examples v0.1.0 (/home/obijuan/Develop/Learn-Rust/learn-examples)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running `target/debug/2025-08-08-ex10-option`
 Valor: 5
 ```
 
