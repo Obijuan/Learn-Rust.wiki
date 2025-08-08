@@ -2945,6 +2945,39 @@ fn main()
 🟢 Valor b: Ningún valor asignado
 ```
 
+* 2025-08-08-ex06-option.rs
+
+Otro método es **expect**, que imprime un mensaje y luego provoca un panic en caso de valor None
+
+```rust
+fn main()
+{
+    //-- Valor opcional. Asignado valor 5
+    let a: Option<u8> = Some(5);
+
+    //-- Ningún valor asignado
+    let b: Option<u8> = None;
+
+    //-- Comprobar todos los casos de a
+    println!("🟢 Valor a: {}", a.expect("No asignado"));
+    
+
+    //-- Comprobar todos los casos de b
+    println!("🟢 Valor b: {}", b.expect("No asignado"));
+
+    println!("Este mensaje NO se imprime porque se aborta antes")
+}
+```
+
+* **Resultado**:
+
+```bash
+🟢 Valor a: 5
+
+thread 'main' panicked at src/bin/2025-08-08-ex05-option.rs:15:34:
+No asignado
+[...]
+```
 
 (DEBUG)  
 🚧 TODO 🚧
