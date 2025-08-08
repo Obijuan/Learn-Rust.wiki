@@ -3279,6 +3279,36 @@ panic!: "Error"
 [...]
 ```
 
+## Vectores
+
+El tipo Vec<T> es una **lista** de elementos de tipo T
+
+* **2025-08-08-ex13-vec.rs**
+
+En este ejemplo se crea un vector de 3 elementos, y se imprimen
+
+```rust
+fn main() 
+{
+    //-- Definir una lista de 3 bytes
+    let v: Vec<u8> = vec![0xff, 0xaa, 0x00];
+
+    //-- Imprimir los bytes
+    for byte in v {
+        println!("Byte: {:#X}", byte);
+    }
+}
+```
+
+* **Resultado**:
+
+```bash
+Byte: 0xFF
+Byte: 0xAA
+Byte: 0x0
+```
+
 (DEBUG)  
 🚧 TODO 🚧
+* Vector de cadenas
 
