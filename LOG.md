@@ -3076,6 +3076,41 @@ obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ cargo run --bin 2025-08-08-ex
 obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ 
 ```
 
+* **2025-08-08-ex08-args.rs**
+
+En este ejemplo se muestra el número de orden de cada argumento
+
+```rust
+fn main()
+{
+    //-- Obtener el iterador de los argumentos
+    let args = std::env::args();
+
+    println!("➡️ Argumentos:");
+    println!("  🟢 Cantidad: {}", args.len());
+
+    for (i, arg) in args.enumerate() {
+        println!("  🟢 Argumento {}: {}",i,arg);
+    }
+
+}
+```
+
+* **Resultado**:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ cargo run --bin 2025-08-08-ex08-args -- hola como estas
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/2025-08-08-ex08-args hola como estas`
+➡️ Argumentos:
+  🟢 Cantidad: 4
+  🟢 Argumento 0: target/debug/2025-08-08-ex08-args
+  🟢 Argumento 1: hola
+  🟢 Argumento 2: como
+  🟢 Argumento 3: estas
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ 
+```
+
 (DEBUG)  
 🚧 TODO 🚧
 
