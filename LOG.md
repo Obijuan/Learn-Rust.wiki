@@ -3342,10 +3342,38 @@ Numero de bytes: 5
 Vector: [0x0 0x0 0x0 0x0 0x0 ]
 ```
 
+* **2025-08-09-ex02-vec.rs**
+
+El vector puede ser de cualquier tipo, incluidas las cadenas:
+
+```rust
+fn main() 
+{
+    //-- Vector de 5 elementos inicializados a 0
+    //-- [Valor; tamaño]
+    let v: Vec<u8> = vec![0; 5];
+
+    //-- Imprimir longitud del vector
+    println!("Numero de bytes: {}", v.len());
+
+    //-- Imprimir los bytes
+    print!("Vector: [");
+    for byte in v {
+        print!("{:#X} ", byte);
+    }
+    println!("]");
+}
+```
+
+* **Resultado**:
+
+```bash
+Numero de bytes: 3
+Vector: cad1 cad2 cad3 
+```
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* Vector de cadenas
-* Ejemplos de métodos de vectores
 
 
