@@ -3484,6 +3484,8 @@ Cadena: vamos!!!!
 
 * **2025-08-09-ex06-stdin.rs**
 
+En este ejemplo se hace lo mismo, pero de forma más concisa
+
 ```rust
 //-- Modulo io de la biblioteca estándard
 use std::io;
