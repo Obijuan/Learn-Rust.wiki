@@ -3400,6 +3400,45 @@ fn main()
 3
 ```
 
+* **2025-08-09-ex04-vec.rs**
+
+```rust
+fn main() 
+{
+    //-- Vector de bytes vacío
+    let mut v: Vec<u8> = Vec::new();
+
+    //-- Meter elementos dinámicamente
+    v.push(0x01);
+    v.push(0x02);
+    v.push(0x03);
+
+    for i in 0..5 {
+
+        //-- Leer un elemento
+        let e = v.get(i);
+        match e {
+            Some(value) => {
+                println!("Vector {}: {}", i, value);
+            }
+            None => {
+                println!("Vector {}: No existe", i);
+            }
+        }
+    }
+}
+```
+
+* **Resultado**:
+
+```bash
+Vector 0: 1
+Vector 1: 2
+Vector 2: 3
+Vector 3: No existe
+Vector 4: No existe
+```
+
 (DEBUG)  
 🚧 TODO 🚧
 
