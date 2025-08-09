@@ -3372,6 +3372,34 @@ Numero de bytes: 3
 Vector: cad1 cad2 cad3 
 ```
 
+* **2025-08-09-ex03-vec.rs**
+
+```rust
+fn main() 
+{
+    //-- Vector de bytes vacío
+    let mut v: Vec<u8> = Vec::new();
+
+    //-- Meter elementos dinámicamente
+    v.push(0x01);
+    v.push(0x02);
+    v.push(0x03);
+
+    //-- Imprimir todos los elementos
+    for e in v {
+        println!("{}", e);
+    }
+}
+```
+
+* **Resultado**:
+
+```bash
+1
+2
+3
+```
+
 (DEBUG)  
 🚧 TODO 🚧
 
