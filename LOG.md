@@ -3312,9 +3312,39 @@ Byte: 0xAA
 Byte: 0x0
 ```
 
+* **2025-08-09-ex01-vec.rs**
+
+Con la macro `vec!` se pueden inicializar los vectores con el formato `[Elemento; valor]`
+
+```rust
+fn main() 
+{
+    //-- Vector de 5 elementos inicializados a 0
+    //-- [Valor; tamaño]
+    let v: Vec<u8> = vec![0; 5];
+
+    //-- Imprimir longitud del vector
+    println!("Numero de bytes: {}", v.len());
+
+    //-- Imprimir los bytes
+    print!("Vector: [");
+    for byte in v {
+        print!("{:#X} ", byte);
+    }
+    println!("]");
+}
+```
+
+* **Resultado**:
+
+```bash
+Numero de bytes: 5
+Vector: [0x0 0x0 0x0 0x0 0x0 ]
+```
+
 (DEBUG)  
 🚧 TODO 🚧
-* Crear valores repetidos
+
 * Vector de cadenas
 * Ejemplos de métodos de vectores
 
