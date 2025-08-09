@@ -3551,6 +3551,43 @@ Introduce cadena: holi!
 Cadena: holi!
 ```
 
+## Escritura en fichero binario
+
+* **2025-08-09-ex08-file.rs**
+
+En este ejemplo se genera el archivo binario "test.bin" con 4 bytes
+
+use std::{fs::File, io::Write};
+
+fn main() 
+{
+    //-- Nombre del archivo binario
+    const FILE_NAME:&str = "test.bin";
+
+    //-- Crear fichero
+    let mut file = File::create(FILE_NAME)
+        .expect("Error al crear el archivo!!");
+
+    //-- Datos a escribir
+    let data = [0x01, 0x02, 0x03, 0x04];
+
+    //-- Escribir!
+    file.write(&data).expect("Error en la escritura");
+}
+
+Una vez ejecutado, aparece el archivo `test.bin`. Comprobamos su contenido con el comando `hd`:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ ls
+Cargo.lock  Cargo.toml  src  target  test.bin
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ hd test.bin 
+00000000  01 02 03 04                                       |....|
+00000004
+obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ 
+```
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
