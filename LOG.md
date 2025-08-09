@@ -3586,6 +3586,46 @@ obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ hd test.bin
 obijuan@JANEL:~/Develop/Learn-Rust/learn-examples$ 
 ```
 
+## Lectura de ficheros binarios
+
+* **2025-08-09-ex09-file.rs**
+
+Ejemplo de lectura del archivo binario "test.bin". Su contenido se muestra en la consola
+
+```rust
+use std::{fs::File, io::Read};
+
+fn main() 
+{
+    //-- Nombre del archivo binario
+    const FILE_NAME:&str = "test.bin";
+
+    //-- Abrir fichero
+    let mut file = File::open(FILE_NAME)
+        .expect("Error al leer fichero...");    
+
+    //-- Buffer donde leer el contenido del fichero
+    let mut buffer: Vec<u8> = Vec::new();
+
+    //-- Leer el archivo
+    file.read_to_end(&mut buffer)
+        .expect("Error en la lectura!");
+
+    //-- Imprimir todos los valores que hay en el buffer
+    println!("Contenido del fichero {}", FILE_NAME);
+    for byte in buffer {
+        print!("{} ", byte);
+    }
+    println!();
+}
+```
+
+* **Resultado**:
+
+```bash
+Contenido del fichero test.bin
+1 2 3 4
+```
 
 
 (DEBUG)  
